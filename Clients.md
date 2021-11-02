@@ -30,3 +30,10 @@ This is the base abstract class for the botcraft behaviour system (you can check
 
 # TemplatedBehaviourClient
 
+Derived from the abstract class, it handles all the behaviour tree running mecanism. It uses the [Curiously Recurring Template Pattern](https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern) to ensure behaviour trees built for derived classes can also be used properly.
+
+You should use this class if you want to use the behaviour tree system AND the leaves of your tree should access fields in your derived class (ChatCommandExample illsutrates how to inherit in this case). If the blackboard is sufficient for you, the ``SimpleBehaviourClient`` should be used instead.
+
+# SimpleBehaviourClient
+
+Doesn't have anything specific. Just a specialization of ``TemplatedBehaviourClient`` that you can use as template argument for your behaviour trees. You can also inherit from this class if you need new ``Handle`` functions.

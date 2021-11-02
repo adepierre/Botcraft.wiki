@@ -2,7 +2,7 @@
 
 Botcraft has a built-in behaviour tree system. This page will explain the main points of this system. For a more in-depth explanation of behaviour trees, I recommend reading [this article](https://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php) by Chris Simpson.
 
-Basically, it allows to combine simple actions to form complex behaviours, shaped as trees (hence the name). Here is an example to compare the syntax between traditional code and the botcraft behaviour tree system:
+Basically, it allows to combine simple actions to form complex behaviours, shaped as trees (hence the name). Here is an example to compare the syntax between traditional code and the builder of the botcraft behaviour tree system:
 
 <table>
 <tr>
@@ -113,3 +113,51 @@ auto tree = Builder<MyClient>()
 # Yield
 
 Some action like pathfinding or digging, are not performed instantly. In this case, the action can call the ``Yield`` function. This will pause the behaviour thread until the next step. When this next step happens, the action will resume in the same state as before the ``Yield`` call. Tree swapping or stopping can only happen during these pauses, so it's important to add some ``Yield`` call in your action if they are not performed instantly and require some waiting (they will typically replace some ``std::this_thread::sleep_for``).
+
+# Tree components
+
+There are four components that can be used as nodes in a tree: tree, leaf, decorator and composite.
+
+## Tree
+
+A whole tree can be reused as a node in another one by calling ``.tree()`` in the builder. The subtree and the main tree must share the same context type (you can't add a ``BehaviourTree<BehaviourClient>`` as a subtree of a ``BehaviourTree<SimpleBehaviourClient>``).
+
+## Leaf
+
+Leaf are the actions that will be executed by the client. They can be added to a tree using the ``.leaf()`` function. The the leaf section for more details.
+
+## Decorator
+
+A decorator is a special type of nodes that has only one child, and changes its result. Botcraft has some prebuilt decorators such as the succeeder (that always returns Success, independantly of its child result) or the inverter (that converts a Success in a Failure and a Failure in a Success). Custom decorator can also be defined, by inheriting the ``Botcraft::Decorator`` class. To add a decorator in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. Their declaration has to be closed by a call to ``.end()``.
+
+```c++
+auto tree = Builder<SimpleBehaviourClient>
+    .sequence()
+        .inverter() // <-- shortcut to a predefined decorator
+            .leaf(Foo)
+        .end()
+        .decorator<RepeatUntilSuccess<SimpleBehaviourClient>>(5) // <-- example of a custom decorator with parameter
+            .leaf(Foo)
+        .end()
+    .end()
+.build()
+```
+
+## Composite
+
+A composite is a special type of nodes that has multiple child, and aggregates their results to get its final result. There are two mains composite, both implemented in botcraft: sequence and selector. A sequence is basically a logical AND between all the children: they are ticked one after the other, returning Failure as soon as one of them fails, or success if they all succeed. A selector is a logical OR: all the children are ticked one after the other, returnin Success as soon as one of them succeeds, or Failure if they all fail. Like for the decorator, custom composite can be defined, by inheriting the ``Botcraft::Composite`` class. To add a composite in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. Their declaration has to be closed by a call to ``.end()``.
+
+```c++
+auto tree = Builder<SimpleBehaviourClient>
+    .sequence() // <-- shortcut to a prebuilt composite
+        .leaf(Foo)
+        .leaf(Foo)
+        .leaf(Foo)
+    .end()
+    .composite<Selector<SimpleBehaviourClient>>() // <-- example of a full composite creation
+        .leaf(Foo)
+        .leaf(Foo)
+        .leaf(Foo)
+    .end()
+.build()
+```

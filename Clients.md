@@ -16,7 +16,17 @@ void MyClient::Handle(ClientboundLoginDisconnectPacket &msg)
 
 # ConnectionClient
 
-``ConnectionClient`` is the most basic class. Its role is to keep the connection with the server. It only reacts to packets required to maintain this connection, and can't do much more by itself (it *can* send chat messages though). This client contains a ``should_be_closed`` boolean that can be retrieved to check if this client should be closed (if the server closed the connection for example).
+``ConnectionClient`` is the most basic class. Its role is to keep the connection with the server. It only reacts to packets required to maintain this connection, and can't do much more by itself (it *can* send chat messages though). However, it is very leightweight for both the RAM and CPU, as it doesn't load the game assets, store chunks data or process any physics. Ideal for an AFK only client.
+
+It also contains a ``should_be_closed`` boolean that can be checked to see if this client should be closed (if the server closed the connection for example).
 
 # ManagersClient
+
+``ManagersClient`` extends the previous one by having all the minecraft environment data available through multiple managers: chunks, blocks, entities (not all data yet though, hope to add it soon-ish), inventory... It also runs the client-side physics to keep the player on the ground and preventing it to enter solid blocks. Ideal if you want to get some world data without needing all the behaviour stuff of the other clients.
+
+# BehaviourClient
+
+This is the base abstract class for the botcraft behaviour system (you can check the detailed wiki page about that). It contains a ``Blackboard`` element, that can be used to store arbitrary data. You should **not** inherit or use this class directly.
+
+# TemplatedBehaviourClient
 

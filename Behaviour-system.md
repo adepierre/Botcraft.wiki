@@ -53,9 +53,9 @@ auto behaviour = Builder<SimpleBehaviourClient>()
 </tr>
 </table>
 
-The tree can then just be set as the active one of any class deriving from ``TemplatedBehaviourClient`` for the behaviour to be executed on a dedicated thread, without having to worry about concurrent execution.
+The tree can then just be set as the active one of any class deriving from ``TemplatedBehaviourClient`` for the behaviour to be executed on a dedicated thread, without having to worry about concurrent task execution.
 
-If you don't like the behaviour tree system, it's also totally possible to code your behaviour in a more traditional way in a function. You tree will then just be one leaf calling your function.
+If you don't like the behaviour tree system, it's also totally possible to code your behaviour in a more traditional way in a function. Your tree will then just be composed of one leaf calling your function.
 
 A tree only define a logic flow, when and which function should be executed. It can thus be shared between multiple clients/bots. Trees are applied to a *context* (in our case a client) to actually perform actions following the defined logic.
 
@@ -87,6 +87,8 @@ Status Log(BehaviourClient& client, const std::string& msg) { std::cout << msg <
 auto foo = std::bind(Log, std::placeholders::_1, "foo");
 auto bar = [=](SimpleBehaviourClient& client) { return Log(client, "bar"); }
 ```
+
+A leaf doesn't have to be simple. In fact, a leaf can also call other functions. It's up to you to decide whether you want to have a very generic leaf that you can reuse multiple times in a tree, or a very specific one, that can replace a full part of a tree with a more traditional code style.
 
 # Custom Client
 

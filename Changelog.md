@@ -4,7 +4,7 @@ Here you can track the history of the project from the time I started this page.
 
 - Add entity system
 - Add entity bounding box rendering
-- Many code optimizations to reduce bottlnecks:
+- Many code optimizations to reduce bottlenecks:
     - chunk data loading
     - game assets loading
     - chunk rendering faces generation

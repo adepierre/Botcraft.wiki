@@ -22,7 +22,7 @@ It also contains a ``should_be_closed`` boolean that can be checked to see if th
 
 # ManagersClient
 
-``ManagersClient`` extends the previous one by having all the minecraft environment data available through multiple managers: chunks, blocks, entities (not all data yet though, hope to add it soon-ish), inventory... It also runs the client-side physics to keep the player on the ground and preventing it to enter solid blocks. Ideal if you want to get some world data without needing all the behaviour stuff of the other clients.
+``ManagersClient`` extends the previous one by having all the minecraft environment data available through multiple managers: chunks, blocks, entities, inventory... It also runs the client-side physics to keep the player on the ground and preventing it to enter solid blocks. Ideal if you want to get some world data without needing all the behaviour stuff of the other clients.
 
 # BehaviourClient
 

@@ -1,5 +1,9 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 02/22
+
+- Add basic logger
+
 # 01/22
 
 - Add entity system

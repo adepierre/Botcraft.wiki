@@ -3,6 +3,7 @@ Here you can track the history of the project from the time I started this page.
 # 02/22
 
 - Add basic logger
+- Add 1.18.2 support
 
 # 01/22
 

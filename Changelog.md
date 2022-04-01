@@ -1,5 +1,15 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 03/22
+
+- Add item max stack size information
+- Improve inventory related behaviour tasks
+    - Add trading (version 1.14+ only)
+    - Add crafting (in inventory and with a crafting table)
+    - Add right click for inventory
+    - Various bug fixing
+- New full example available: fully automatic dispenser farm (details coming soon™)
+
 # 02/22
 
 - Add basic logger

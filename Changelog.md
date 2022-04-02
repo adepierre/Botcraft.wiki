@@ -3,6 +3,7 @@ Here you can track the history of the project from the time I started this page.
 # 03/22
 
 - Add item max stack size information
+- Add block variable info to blockstates ("age" for crops, "facing" for pistons etc...)
 - Improve inventory related behaviour tasks
     - Add trading (version 1.14+ only)
     - Add crafting (in inventory and with a crafting table)

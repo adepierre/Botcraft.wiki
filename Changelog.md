@@ -9,7 +9,7 @@ Here you can track the history of the project from the time I started this page.
     - Add crafting (in inventory and with a crafting table)
     - Add right click for inventory
     - Various bug fixing
-- New full example available: fully automatic dispenser farm (details coming soon™)
+- New full example available: fully automatic dispenser farm
 
 # 02/22
 

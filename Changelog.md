@@ -1,5 +1,13 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 04/22
+
+- More chunk loading optimizations. The following table presents the average loading time of chunks in ms (same hardware, same world, average of 5 runs of 461 chunks).
+
+| Botcraft version                | 2021       | 01/2022    | 04/2022   |
+|---------------------------------|------------|------------|-----------|
+| Average chunk loading time (ms) | 7.77 ± 1.3 | 5.28 ± 1.4 | 3.2 ± 0.6 |
+
 # 03/22
 
 - Add item max stack size information

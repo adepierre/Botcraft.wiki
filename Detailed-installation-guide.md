@@ -63,7 +63,9 @@ Launch the installer. Make sure "Desktop development with C++" is checked (this 
 
 # Download the source code
 
-You have two alternatives to download the source code: as a zip folder from github, or using git. Please note that even if you don't use git to download the code, **it is still required** during the build process to automatically download the dependencies.
+You have two alternatives to download the source code: as a zip folder from github, or using git. Please note that even if you don't use git to download the code, you still need to have it installed on your computer to automatically download the dependencies during the build process.
+
+If you just want to test Botcraft and don't really know how to use git, the Zip method is fine. However, it means you'll have to delete and redownload the whole folder everytime you want to update Botcraft to the latest version. Using the git method on the other hand means that updating the code is as simple as running git pull.
 
 ### Zip from github
 

@@ -1,6 +1,6 @@
 This page is a detailed installation guide for Windows. If you're on Linux, I assume you know enough to compile this lib. Otherwise feel free to open an issue detailing what you need to know. If you're on Mac, good luck, I've no idea how it works.
 
-TL;DR: install Git, install CMake, install Microsoft MSVC C++ compiler, download the source code, compile
+TL;DR: install Git, install CMake, install MSVC C++ compiler, download the source code, compile
 
 Some of the screens below will be in french, but it shouldn't be too different in other languages.
 

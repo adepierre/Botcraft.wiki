@@ -2,6 +2,7 @@ Here you can track the history of the project from the time I started this page.
 
 # 06/22
 - Update to 1.19
+- Fix chat parsing on modified servers (like Paper)
 
 # 04/22
 

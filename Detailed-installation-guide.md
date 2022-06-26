@@ -39,7 +39,7 @@ Launch the installer and install CMake. You can keep all the default values or c
 
 # Install MSVC C++ compiler
 
-For the C++ compiler you have the choice between installing the full Visual Studio Community IDE (C++ compiler will be included), or only the compiler by installing the Visual Build Tools. I highly recommand installing the full IDE as it will be easier with a graphical interface than with a command line tool if you're not too experienced. Obviously if you know what you're doing, any working C++ dev env using MSVC compiler should be fine (MINGW on windows is not tested on Botcraft).
+For the C++ compiler you have the choice between installing the full Visual Studio Community IDE (C++ compiler will be included), or only the compiler by installing the Visual Build Tools. I highly recommand installing the full IDE as it will be easier with a graphical interface than with a command line tool if you're not too experienced. Obviously if you know what you're doing, any working C++ dev env using MSVC compiler should be fine (MinGW should also work, but is not regularly tested).
 
 As I don't really want to reinstall everything on my system, I won't have screenshots for all steps here, if you follow this tutorial and are able to get more screenshots, feel free to drop them in a discussion or an issue and I'll add them to this tutorial.
 

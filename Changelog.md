@@ -1,5 +1,10 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 07/22
+- Physics now works with climbable blocks (ladder/vines/scaffholding etc...)
+- Pathfinding can use climbable blocks to go up/down and free fall without taking damages
+- New detailed compilation guide in the [wiki](https://github.com/adepierre/Botcraft/wiki/Detailed-installation-guide)
+
 # 06/22
 - Update to 1.19
 - Fix chat parsing on modified servers (like Paper)

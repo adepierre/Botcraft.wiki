@@ -126,7 +126,7 @@ A whole tree can be reused as a node in another one by calling ``.tree()`` in th
 
 ## Leaf
 
-Leaf are the actions that will be executed by the client. They can be added to a tree using the ``.leaf()`` function. The the leaf section for more details.
+Leaf are the actions that will be executed by the client. They can be added to a tree using the ``.leaf()`` function. See the leaf section for more details.
 
 ## Decorator
 

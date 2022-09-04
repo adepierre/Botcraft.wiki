@@ -2,6 +2,7 @@ Here you can track the history of the project from the time I started this page.
 
 # 08/22
 - Update to 1.19.1 and 1.19.2
+- Add support to connect to enforce-secure-profile=true servers for 1.19+
 
 # 07/22
 - Physics now works with climbable blocks (ladder/vines/scaffholding etc...)

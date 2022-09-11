@@ -1,5 +1,8 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 09/22
+- Add support for signed chat in 1.19.1+
+
 # 08/22
 - Update to 1.19.1 and 1.19.2
 - Add support to connect to enforce-secure-profile=true servers for 1.19+

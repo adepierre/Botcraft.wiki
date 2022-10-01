@@ -2,6 +2,7 @@ Here you can track the history of the project from the time I started this page.
 
 # 09/22
 - Add support for signed chat in 1.19.1+
+- Add automatic release generation
 
 # 08/22
 - Update to 1.19.1 and 1.19.2

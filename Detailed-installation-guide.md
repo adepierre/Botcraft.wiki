@@ -1,4 +1,8 @@
-This page is a detailed installation guide for Windows. If you're on Linux, I assume you know enough to compile this lib. Otherwise feel free to open an issue detailing what you need to know. If you're on Mac, good luck, I've no idea how it works.
+This page is a detailed compilation guide for Windows. If you just want to try the library, there is a [precompiled](https://github.com/adepierre/Botcraft/releases/tag/latest) version available.
+
+If you're on Linux, I assume you know enough to compile this lib. Otherwise feel free to open an issue detailing what you need to know.
+
+If you're on Mac, good luck, I've no idea how it works.
 
 TL;DR: install Git, install CMake, install MSVC C++ compiler, download the source code, compile
 

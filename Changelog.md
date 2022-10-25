@@ -1,5 +1,8 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 10/22
+- improving block placement task to be more vanilla like (togglable midair placement)
+
 # 09/22
 - Add support for signed chat in 1.19.1+
 - Add automatic release generation

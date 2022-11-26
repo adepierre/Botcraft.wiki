@@ -1,5 +1,12 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 11/22
+- Add effects to entities (slowness, haste, etc...)
+- Add best tool data to all blockstates
+- Digging task now uses accurate breaking time based on tool, block, effects etc...
+- Add previously missing TadPole entity (fixing dispenser farm example)
+- Add automatic test framework to the project
+
 # 10/22
 - Improving block placement task to be more vanilla like (togglable midair placement)
 

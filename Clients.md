@@ -16,7 +16,7 @@ void MyClient::Handle(ClientboundLoginDisconnectPacket &msg)
 
 # ConnectionClient
 
-``ConnectionClient`` is the most basic class. Its role is to keep the connection with the server. It only reacts to packets required to maintain this connection, and can't do much more by itself (it *can* send chat messages though). However, it is very leightweight for both the RAM and CPU, as it doesn't load the game assets, store chunks data or process any physics. Ideal for an AFK only client.
+``ConnectionClient`` is the most basic class. Its role is to keep the connection with the server. It only reacts to packets required to maintain this connection, and can't do much more by itself (it *can* send chat messages though). However, it is very lightweight for both the RAM and CPU, as it doesn't load the game assets, store chunks data or process any physics. Ideal for an AFK only client.
 
 It also contains a ``should_be_closed`` boolean that can be checked to see if this client should be closed (if the server closed the connection for example).
 

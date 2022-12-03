@@ -1,5 +1,8 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 12/22
+- Add a function to send commands to server for all versions
+
 # 11/22
 - Add effects to entities (slowness, haste, etc...)
 - Add best tool data to all blockstates

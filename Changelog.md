@@ -2,6 +2,7 @@ Here you can track the history of the project from the time I started this page.
 
 # 12/22
 - Add a function to send commands to server for all versions
+- Add 1.19.3 compatibility, including 1.20 preview features
 
 # 11/22
 - Add effects to entities (slowness, haste, etc...)

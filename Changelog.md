@@ -1,5 +1,36 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 01/23
+- Add a new github action to generate precompiled versions for any minecraft version (on demand)
+- Big refactor of protocolCraft, bumping its requirements from C++11 to C++17 (matching botcraft). No big interface changes, but cleaner internal code
+- Replacing nlohmann json dependency with ad-hoc class with similar interface
+- Refactoring ugly NBT class using C++17 features to get a new and shiny interface
+- Optimizing the build process. The following tables present the building time of the solution for various compilers (same hardware, no parallelization, with compression and encryption enabled)
+
+MSVC (Windows)
+|     Target    | 2022 | 01/2023 |  Diff  |
+|:-------------:|:----:|:-------:|:------:|
+| protocolCraft |  38s |    34s  | -11% ↓ |
+|    botcraft   | 251s |    74s  | -71% ↓ |
+|    examples   |  53s |    58s  |  +9% ↑ |
+|     total     | 342s |   166s  | -52% ↓ |
+
+Clang (Linux)
+|     Target    | 2022 | 01/2023 |  Diff  |
+|:-------------:|:----:|:-------:|:------:|
+| protocolCraft |  39s |    32s  | -18% ↓ |
+|    botcraft   | 293s |   117s  | -60% ↓ |
+|    examples   |  51s |    56s  | +10% ↑ |
+|     total     | 383s |   205s  | -46% ↓ |
+
+GCC (Linux)
+|     Target    | 2022 | 01/2023 |  Diff  |
+|:-------------:|:----:|:-------:|:------:|
+| protocolCraft |  38s |    41s  |  +8% ↑ |
+|    botcraft   | 319s |   265s  | -17% ↓ |
+|    examples   |  55s |    56s  |  +2% ↑ |
+|     total     | 412s |   362s  | -12% ↓ |
+
 # 12/22
 - Add a function to send commands to server for all versions
 - Add 1.19.3 compatibility, including 1.20 preview features

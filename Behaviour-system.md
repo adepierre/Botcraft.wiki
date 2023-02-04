@@ -144,7 +144,7 @@ auto tree = Builder<SimpleBehaviourClient>
         // Same thing but with named decorators
         .inverter("Named inverter").leaf(Foo)
         .decorator<RepeatUntilSuccess<SimpleBehaviourClient>>("Named RepeatUntilSuccess with parameter", 5).leaf(Foo)
-    .end()
+    .end();
 ```
 
 ## Composite
@@ -168,7 +168,7 @@ auto tree = Builder<SimpleBehaviourClient>
         .composite<Selector<SimpleBehaviourClient>>("Named Selector") // <-- named selector
             .leaf(Foo)
         .end()
-    .end()
+    .end();
 ```
 
 # Custom Client

@@ -1,5 +1,52 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 02/23 : behaviour tree update
+
+- log an error when trying to connect to online mode with offline account
+- bots are now right-handed
+- add custom stack trace when exception happens during behaviour tree execution
+- added behaviour tree visualizer and debugger window
+- compile time validation of tree structure when declared with the Builder
+- behaviour tree nodes can be named when declared with the Builder
+- (BREAKING) less verbose tree declaration when using the Builder
+<table>
+<tr>
+<th>Old Builder</th>
+<th>New Builder</th>
+</tr>
+<tr>
+<td>
+<pre>
+
+```c++
+auto tree = Builder<SimpleBehaviourClient>()
+    .sequence()
+        .inverter()
+            .leaf(Foo)
+        .end()
+        .succeeder()
+            .leaf(Bar)
+        .end()
+    .end()
+.build();
+```
+</pre>
+</td>
+<td>
+<pre>
+
+```c++
+auto tree = Builder<SimpleBehaviourClient>("My tree")
+    .sequence("Root sequence")
+        .inverter().leaf("Foo leaf", Foo) // anonymous inverter applied to named leaf
+        .succeeder("My succeeder").leaf(Bar) // named succeeder applied to anonymous leaf
+    .end();
+```
+</pre>
+</td>
+</tr>
+</table>
+
 # 01/23
 - Add a new github action to generate precompiled versions for any minecraft version (on demand)
 - Big refactor of protocolCraft, bumping its requirements from C++11 to C++17 (matching botcraft). No big interface changes, but cleaner internal code

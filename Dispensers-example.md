@@ -21,7 +21,7 @@ All the functions prefixed with ``Botcraft::`` are the one provided by the libra
 The root of the tree is a sequence, meaning that it will execute each child until either it reaches the end or one child fails, in which case it will start back from the begining. The first selector child is used to initialize the bot only the first time the tree is executed.
 Then, the tree is just a succession of subtrees or simple functions. From the start to the end:
 - a subtree to collect emeralds
-- a subtree to clean the output chests of the two mob spawners (i.e. delete ununsed items)
+- a subtree to clean the output chests of the two mob spawners (i.e. delete unused items)
 - a call to ``SortInventory`` that will stack same items into one slot in the inventory
 - a leaf to destroy the poisonous potatoes against the cactus
 - a subtree to deal with mobs with frost walker boots

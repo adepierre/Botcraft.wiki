@@ -132,7 +132,8 @@ auto tree_with_named_leaf = Builder<SimpleBehaviourClient>()
 
 ## Decorator
 
-A decorator is a special type of nodes that has only one child, and changes its result. Botcraft has some prebuilt decorators such as the succeeder (that always returns Success, independantly of its child result) or the inverter (that converts a Success in a Failure and a Failure in a Success). Custom decorator can also be defined, by inheriting the ``Botcraft::Decorator`` class. To add a decorator in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. In both cases, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this decorator execution.
+A decorator is a special type of nodes that has only one child, and changes its result. Botcraft has some prebuilt decorators such as the succeeder (that always returns Success, independantly of its child result) or the inverter (that converts a Success in a Failure and a Failure in a Success). To add a decorator in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. In both cases, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this decorator execution.
+Custom decorator can also be defined, by inheriting the ``Botcraft::Decorator`` class. When doing so, you must either add ``using Decorator<T>::Decorator;`` to your class to have access to base Decorator constructor, or have all your custom class constructors taking a std::string (or better a const std::string&) as first parameter. 
 
 ```c++
 auto tree = Builder<SimpleBehaviourClient>
@@ -149,7 +150,9 @@ auto tree = Builder<SimpleBehaviourClient>
 
 ## Composite
 
-A composite is a special type of nodes that has multiple child, and aggregates their results to get its final result. There are two mains composite, both implemented in botcraft: sequence and selector. A sequence is basically a logical AND between all the children: they are ticked one after the other, returning Failure as soon as one of them fails, or success if they all succeed. A selector is a logical OR: all the children are ticked one after the other, returnin Success as soon as one of them succeeds, or Failure if they all fail. Like for the decorator, custom composite can be defined, by inheriting the ``Botcraft::Composite`` class. To add a composite in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. Their declaration has to be closed by a call to ``.end()``. When creating a composite in a builder, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this composite execution.
+A composite is a special type of nodes that has multiple child, and aggregates their results to get its final result. There are two mains composite, both implemented in botcraft: sequence and selector. A sequence is basically a logical AND between all the children: they are ticked one after the other, returning Failure as soon as one of them fails, or success if they all succeed. A selector is a logical OR: all the children are ticked one after the other, returnin Success as soon as one of them succeeds, or Failure if they all fail. To add a composite in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. Their declaration has to be closed by a call to ``.end()``. When creating a composite in a builder, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this composite execution.
+
+Like for the Decorator, custom composite can be defined by inheriting the ``Botcraft::Composite`` class. When doing so, you must either add ``using Composite<T>::Composite;`` to your class to have access to base Composite constructor, or have all your custom class constructors taking a std::string (or better a const std::string&) as first parameter. 
 
 ```c++
 auto tree = Builder<SimpleBehaviourClient>
@@ -174,6 +177,8 @@ auto tree = Builder<SimpleBehaviourClient>
 # Custom Client
 
 Behaviour trees can be used even with custom client classes, as long as they are derived from ``TemplatedBehaviourClient``. Here is an example of such a client, with an action using the new field and a tree defined with this action. Note that very often, the same thing could be achieved with a ``SimpleBehaviourClient`` and the blackboard.
+
+If you're using the behaviour trees totally outside of Botcraft system, you can even use any type you want as context. A BehaviourTree<int> or BehaviourTree<MyContext> are valid and will compile and behave as expected when ticked.
 
 ```c++
 class MyClient : public TemplatedBehaviourClient<MyClient>

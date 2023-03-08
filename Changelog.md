@@ -1,5 +1,14 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 03/23
+
+- BOTCRAFT_USE_IMGUI is fully internal (no need to define it when linking to botcraft)
+- client jar file URL is automatically retrieved during cmake configure instead of hardcoded for each version
+- Fix block entities data not loaded to the right position in world
+- Big rewrite of internal code generation tools to simplify/speed-up update process on new minecraft version
+- many value fixes in assets json files (block hardness, item stack size etc...)
+- fix crash when receiving a packet containing a sculk vibration particle
+
 # 02/23 : behaviour tree update
 
 - log an error when trying to connect to online mode with offline account

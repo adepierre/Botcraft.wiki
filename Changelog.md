@@ -2,6 +2,7 @@ Here you can track the history of the project from the time I started this page.
 
 # 03/23
 
+- GAME_VERSION renamed to BOTCRAFT_GAME_VERSION for consistency with other options
 - BOTCRAFT_USE_IMGUI is fully internal (no need to define it when linking to botcraft)
 - client jar file URL is automatically retrieved during cmake configure instead of hardcoded for each version
 - Fix block entities data not loaded to the right position in world

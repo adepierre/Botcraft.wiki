@@ -9,6 +9,7 @@ Here you can track the history of the project from the time I started this page.
 - Big rewrite of internal code generation tools to simplify/speed-up update process on new minecraft version
 - many value fixes in assets json files (block hardness, item stack size etc...)
 - fix crash when receiving a packet containing a sculk vibration particle
+- new issue form available to automatically trigger library build for any supported MC version
 
 # 02/23 : behaviour tree update
 

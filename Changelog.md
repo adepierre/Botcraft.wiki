@@ -1,5 +1,20 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 04/23
+
+- new SyncAction function in behaviour clients, will block until action is done (or fails)
+- add support for gzip compressed nbt files
+- new online test framework (see [dedicated wiki page](https://github.com/adepierre/Botcraft/wiki/Test-framework)) with tests for
+    - block interaction
+    - block mining
+    - entities handling
+    - inventory management
+    - chest interaction
+    - crafting
+    - pathfinding
+    - physics
+    - world data
+
 # 03/23
 
 - GAME_VERSION renamed to BOTCRAFT_GAME_VERSION for consistency with other options

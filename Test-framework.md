@@ -45,7 +45,12 @@ _The four possible test status indicator_
 
 ![image](https://user-images.githubusercontent.com/24371370/231891093-a0f26948-ea6c-46ca-a170-c3443f863ef4.png)
 
-When a test fails, a book is created 
+When a test fails, a book is created with a summary of what went wrong (as Minecraft book pages are pretty small, it might be truncated though, see test console output for full details). For versions <1.14, books are in an item frame instead of a lectern. As you are in creative mode, you can't pop it out of the item frame. You have to "Pick Block click" (mouse wheel usually) it to copy it to your inventory.
+
+_Example failure book content_
+
+![image](https://user-images.githubusercontent.com/24371370/231894135-76b69445-585a-4d4f-93c6-c56d618ef823.png)
+
 
 ## Command line arguments
 

@@ -1,5 +1,9 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 05/23
+
+- new automatically generated [documentation](https://adepierre.github.io/Botcraft/) available
+
 # 04/23
 
 - new SyncAction function in behaviour clients, will block until action is done (or fails)

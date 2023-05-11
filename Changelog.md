@@ -3,6 +3,7 @@ Here you can track the history of the project from the time I started this page.
 # 05/23: documentation update
 
 - new automatically generated [documentation](https://adepierre.github.io/Botcraft/) available
+- fix some pathfinding issues in world download of example 6
 
 # 04/23: testing update
 

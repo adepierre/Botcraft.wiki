@@ -15,7 +15,7 @@ The result implementation is built around Catch2 and subprocess.h to have a Mine
 
 ## Server setup
 
-Every time the test executable is called, the server is initialized from scratch. It means that previous test runs won't interfere with current ones. It also means that we can't run multiple instances of the test executable to run the tests in parallel (as it would spawn multiple servers). This is why all the tests are registered as only one in CTest. Otherwise CTest would launch each test on different processes, requiring to reinitializing the server everytime, wasting a lot of time between tests.
+Every time the test executable is called, the server is initialized from scratch. It means that previous test runs won't interfere with current ones. It also means that we can't run multiple instances of the test executable to run the tests in parallel (as it would spawn multiple servers). This is why all the tests are registered as only one in CTest. Otherwise CTest would launch each test on different processes, requiring to reinitialize the server everytime, wasting a lot of time between tests.
 
 Server setup includes jar libraries extraction (for recent minecraft versions), world generation and server.properties and gamerules setup.
 Server cleanup makes sure all files are properly saved on disk before shutting down (which means you can restart the server after the tests if you want to check the state of a specific test).

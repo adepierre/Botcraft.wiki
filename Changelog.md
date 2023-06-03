@@ -1,5 +1,11 @@
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+# 06/23: plugin update
+
+- add plugin system to protocolCraft for mod support, see the [plugin repo](https://github.com/adepierre/protocolcraft-plugin) and the [wiki page](https://github.com/adepierre/Botcraft/wiki/Mod-support)
+- fix crash when connecting to modded server with additional enum values
+- fix day time when light cycle is off on server
+
 # 05/23: documentation update
 
 - new automatically generated [documentation](https://adepierre.github.io/Botcraft/) available

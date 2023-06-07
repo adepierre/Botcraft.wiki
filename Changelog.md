@@ -5,6 +5,8 @@ Here you can track the history of the project from the time I started this page.
 - add plugin system to protocolCraft for mod support, see the [plugin repo](https://github.com/adepierre/protocolcraft-plugin) and the [wiki page](https://github.com/adepierre/Botcraft/wiki/Mod-support)
 - fix crash when connecting to modded server with unknown enum values
 - fix day time when light cycle is off on server
+- add 1.20 compatibility
+- test name written on both sides of signs on the test server (when compiled for 1.20+ versions)
 
 # 05/23: documentation update
 

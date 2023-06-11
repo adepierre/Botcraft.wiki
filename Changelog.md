@@ -1,6 +1,8 @@
+# Changelog
+
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
-# 06/23: plugin update
+## 06/23: plugin update
 
 - add plugin system to protocolCraft for mod support, see the [plugin repo](https://github.com/adepierre/protocolcraft-plugin) and the [wiki page](https://github.com/adepierre/Botcraft/wiki/Mod-support)
 - fix crash when connecting to modded server with unknown enum values
@@ -8,12 +10,12 @@ Here you can track the history of the project from the time I started this page.
 - add 1.20 compatibility
 - test name written on both sides of signs on the test server (when compiled for 1.20+ versions)
 
-# 05/23: documentation update
+## 05/23: documentation update
 
 - new automatically generated [documentation](https://adepierre.github.io/Botcraft/) available
 - fix some pathfinding issues in world download of example 6
 
-# 04/23: testing update
+## 04/23: testing update
 
 - new SyncAction function in behaviour clients, will block until action is done (or fails)
 - add support for gzip compressed nbt files
@@ -28,7 +30,7 @@ Here you can track the history of the project from the time I started this page.
     - physics
     - world data
 
-# 03/23
+## 03/23
 
 - GAME_VERSION renamed to BOTCRAFT_GAME_VERSION for consistency with other options
 - BOTCRAFT_USE_IMGUI is fully internal (no need to define it when linking to botcraft)
@@ -40,7 +42,7 @@ Here you can track the history of the project from the time I started this page.
 - new issue form available to automatically trigger library build for any supported MC version
 - Add 1.19.4 compatibility, including 1.20 preview features (Cherry Grove biome/blocks and sniffer entity)
 
-# 02/23 : behaviour tree update
+## 02/23 : behaviour tree update
 
 - log an error when trying to connect to online mode with offline account
 - bots are now right-handed
@@ -87,7 +89,7 @@ auto tree = Builder<SimpleBehaviourClient>("My tree")
 </tr>
 </table>
 
-# 01/23
+## 01/23
 - Add a new github action to generate precompiled versions for any minecraft version (on demand)
 - Big refactor of protocolCraft, bumping its requirements from C++11 to C++17 (matching botcraft). No big interface changes, but cleaner internal code
 - Replacing nlohmann json dependency with ad-hoc class with similar interface
@@ -118,39 +120,39 @@ GCC (Linux)
 |    examples   |  55s |    56s  |  +2% ↑ |
 |     total     | 412s |   362s  | -12% ↓ |
 
-# 12/22
+## 12/22
 - Add a function to send commands to server for all versions
 - Add 1.19.3 compatibility, including 1.20 preview features
 - Fix MSVC compiler warnings for a clean compile output
 
-# 11/22
+## 11/22
 - Add effects to entities (slowness, haste, etc...)
 - Add best tool data to all blockstates
 - Digging task now uses accurate breaking time based on tool, block, effects etc...
 - Add previously missing TadPole entity (fixing dispenser farm example)
 - Add automatic test framework to the project
 
-# 10/22
+## 10/22
 - Improving block placement task to be more vanilla like (togglable midair placement)
 
-# 09/22
+## 09/22
 - Add support for signed chat in 1.19.1+
 - Add automatic release generation
 
-# 08/22
+## 08/22
 - Update to 1.19.1 and 1.19.2
 - Add support to connect to enforce-secure-profile=true servers for 1.19+
 
-# 07/22
+## 07/22
 - Physics now works with climbable blocks (ladder/vines/scaffholding etc...)
 - Pathfinding can use climbable blocks to go up/down and free fall without taking damages
 - New detailed compilation guide in the [wiki](https://github.com/adepierre/Botcraft/wiki/Detailed-installation-guide)
 
-# 06/22
+## 06/22
 - Update to 1.19
 - Fix chat parsing on modified servers (like Paper)
 
-# 04/22
+## 04/22
 
 - More chunk loading optimizations. The following table presents the average loading time of chunks in ms (same hardware, same world, average of 5 runs of 461 chunks).
 
@@ -158,7 +160,7 @@ GCC (Linux)
 |---------------------------------|------------|------------|-----------|
 | Average chunk loading time (ms) | 7.77 ± 1.3 | 5.28 ± 1.4 | 3.2 ± 0.6 |
 
-# 03/22
+## 03/22
 
 - Add item max stack size information
 - Add block variable info to blockstates ("age" for crops, "facing" for pistons etc...)
@@ -169,12 +171,12 @@ GCC (Linux)
     - Various bug fixing
 - New full example available: fully automatic dispenser farm
 
-# 02/22
+## 02/22
 
 - Add basic logger
 - Add 1.18.2 support
 
-# 01/22
+## 01/22
 
 - Add entity system
 - Add entity bounding box rendering

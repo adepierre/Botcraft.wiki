@@ -1,3 +1,5 @@
+# Mod support
+
 Minecraft mods can use dedicated channels in the protocol to send and receive data. For more information about that, you can check [this post](https://web.archive.org/web/20220205015421/https://dinnerbone.com/blog/2012/01/13/minecraft-plugin-channels-messaging/) from Dinnerbone, or the [wiki.vg page](https://wiki.vg/Plugin_channels).
 
 As it is not possible to know in advance which mods will be present, protocolCraft can't parse these data and only exposes them as raw byte arrays, leaving your Botcraft based program the task to serialize/deserialize them. This page aims to explain how you can do that.

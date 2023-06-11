@@ -8,7 +8,7 @@ Different functionalities in Botcraft are implemented through a hierarchy of Cli
 
 Note that for any client in this hierarchy, you only need to override the ``Handle(ProtocolCraft::PacketName)`` function to automatically react to incoming ``PacketName`` packets. However, if this Handle was already implemented in a parent, don't forget to call ``Parent::Handle`` at the top of your own ``Handle`` to avoid overriding library code with your own. For example, the ``Handle(ClientboundLoginDisconnectPacket& msg)`` function on a custom class derived from ``ConnectionClient`` would be:
 
-```c++
+```cpp
 void MyClient::Handle(ClientboundLoginDisconnectPacket &msg)
 {
     ConnectionClient::Handle(msg);

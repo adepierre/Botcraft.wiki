@@ -1,3 +1,5 @@
+# Detailed from source installation guide
+
 This page is a detailed compilation guide for Windows. If you just want to try the library, there is a [precompiled](https://github.com/adepierre/Botcraft/releases/tag/latest) version available.
 
 If you're on Linux, I assume you know enough to compile this lib. Otherwise feel free to open an issue detailing what you need to know.
@@ -8,7 +10,7 @@ TL;DR: install Git, install CMake, install MSVC C++ compiler, download the sourc
 
 Some of the screens below will be in french, but it shouldn't be too different in other languages.
 
-# Install Git
+## Install Git
 
 Go on the [git website](https://git-scm.com/download/win) to download the installer.
 
@@ -30,7 +32,7 @@ Type in git and press enter.
 
 If git is correctly installed, you should see a bunch of text describing how it works. You don't need to understand it. If there is a problem with the installation, you should get something like ``'git' is not recognized as an internal or external command, operable program or batch file``. In this case try to reinstall git and make sure to select the right PATH option.
 
-# Install CMake
+## Install CMake
 
 Download CMake from the [website](https://cmake.org/download/), make sure you download the installer, and not the source code.
 
@@ -41,7 +43,7 @@ Launch the installer and install CMake. You can keep all the default values or c
 ![image](https://user-images.githubusercontent.com/24371370/175786427-9df460f0-a04b-4cfa-b0dc-57289171b23b.png)
 
 
-# Install MSVC C++ compiler
+## Install MSVC C++ compiler
 
 For the C++ compiler you have the choice between installing the full Visual Studio Community IDE (C++ compiler will be included), or only the compiler by installing the Visual Build Tools. I highly recommand installing the full IDE as it will be easier with a graphical interface than with a command line tool if you're not too experienced. Obviously if you know what you're doing, any working C++ dev env using MSVC compiler should be fine (MinGW should also work, but is not regularly tested).
 
@@ -65,7 +67,7 @@ Go the the download [website](https://visualstudio.microsoft.com/downloads/), sc
 Launch the installer. Make sure "Desktop development with C++" is checked (this is the only one we'll need) and launch the install process. Let the installation process run.
 
 
-# Download the source code
+## Download the source code
 
 You have two alternatives to download the source code: as a zip folder from github, or using git. Please note that even if you don't use git to download the code, you still need to have it installed on your computer to automatically download the dependencies during the build process.
 
@@ -88,7 +90,7 @@ Go in the folder where you want the source code on your computer. Right click in
 
 Wait for a few seconds/minutes for git to clone the source code, and you should get a new ``Botcraft`` folder containing all the source code of the application, ready for the next step.
 
-# Compile
+## Compile
 
 Launch cmake-gui
 
@@ -145,7 +147,7 @@ To test the first executable, we'll assume you have a local server running on th
 While in the ``bin`` folder in Windows file explorer, double click the ``0_HelloWorld.exe`` file to launch it. You should see a new player named BCHelloWorld connecting to the server, saying ``Hello World!`` and then disconnecting after a few seconds. Note that this example does not use the renderer, even if you compiled botcraft with it. To check the rendering part, you can launch the next example ``1_UserControlledExample.exe``. Please note that if you didn't enable the OpenGL rendering in cmake, testing the user controlled example is probably not a good idea as the mouse and keyboard inputs won't be captured.
 
 
-# Uninstall everything
+## Uninstall everything
 
 In case you want to remove all the stuff installed on this page, you need to:
 - uninstall git, cmake and visual using windows uninstall software feature

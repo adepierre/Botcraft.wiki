@@ -15,7 +15,7 @@ Basically, it allows to combine simple actions to form complex behaviours, shape
 <td>
 <pre>
 
-```c++
+```cpp
 bool Behaviour()
 {
     if (!FindFood())
@@ -39,7 +39,7 @@ bool Behaviour()
 <td>
 <pre>
 
-```c++
+```cpp
 auto behaviour = Builder<SimpleBehaviourClient>()
     .sequence()
         .leaf(FindFood)
@@ -80,7 +80,7 @@ There are two buttons at the top of the window:
 
 To use the behaviour tree system, you have to use a class derived from ``BehaviourClient``, which means that you have a ``Blackboard`` object available. This blackboard can be used to store and retrieve any kind of data, indexed by a string. You can use it to pass data from one leaf to another. This tree will for example send "Hello" then "World!" in the chat, the function ``SayBlackboard`` reading the value stored at the location "Say.msg" in the blackboard.
 
-```c++
+```cpp
 auto behaviour = Builder<SimpleBehaviourClient>()
     .sequence()
         .leaf(SetBlackboardData<std::string>, "Say.msg", "Hello")
@@ -97,7 +97,7 @@ Each leaf of the tree represents an action. Botcraft already has a number of pre
 - the first argument must be a reference to an object deriving from ``BehaviourClient`` (that will be the application context of the tree)
 
 These are all examples of valid leaf functions:
-```c++
+```cpp
 Status Success(BehaviourClient& client) { return Status::Success; }
 Status Log(BehaviourClient& client, const std::string& msg) { std::cout << msg << std::endl; return Status::Success; }
 auto foo = std::bind(Log, std::placeholders::_1, "foo");
@@ -125,7 +125,7 @@ Leaf are the actions that will be executed by the client. They can be added to a
 
 When building a leaf in a builder, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this leaf execution. The following trees result in the same behaviour being executed, but the second one will be easier to debug thanks to the named leaf. You can mix named and anonymous leaves in a same tree builder.
 
-```c++
+```cpp
 auto tree_with_anonymous_leaf = Builder<SimpleBehaviourClient>()
     .leaf(Say, "Hello!");
 auto tree_with_named_leaf = Builder<SimpleBehaviourClient>()
@@ -137,7 +137,7 @@ auto tree_with_named_leaf = Builder<SimpleBehaviourClient>()
 A decorator is a special type of nodes that has only one child, and changes its result. Botcraft has some prebuilt decorators such as the succeeder (that always returns Success, independantly of its child result) or the inverter (that converts a Success in a Failure and a Failure in a Success). To add a decorator in a tree, one can either use the short version for prebuilt ones, or the full type for custom ones. In both cases, an optional string can be used to name the node. If specified, it will be used in the behaviour visualizer window as well as in the logged stack trace in case an exception happens during this decorator execution.
 Custom decorator can also be defined, by inheriting the ``Botcraft::Decorator`` class. When doing so, you must either add ``using Decorator<T>::Decorator;`` to your class to have access to base Decorator constructor, or have all your custom class constructors taking a std::string (or better a const std::string&) as first parameter. 
 
-```c++
+```cpp
 auto tree = Builder<SimpleBehaviourClient>
     .sequence()
         .inverter() // <-- shortcut to an anonymous predefined decorator
@@ -156,7 +156,7 @@ A composite is a special type of nodes that has multiple child, and aggregates t
 
 Like for the Decorator, custom composite can be defined by inheriting the ``Botcraft::Composite`` class. When doing so, you must either add ``using Composite<T>::Composite;`` to your class to have access to base Composite constructor, or have all your custom class constructors taking a std::string (or better a const std::string&) as first parameter. 
 
-```c++
+```cpp
 auto tree = Builder<SimpleBehaviourClient>
     .sequence() // <-- shortcut to a prebuilt composite
         .leaf(Foo)
@@ -182,7 +182,7 @@ Behaviour trees can be used even with custom client classes, as long as they are
 
 If you're using the behaviour trees totally outside of Botcraft system, you can even use any type you want as context. A BehaviourTree<int> or BehaviourTree<MyContext> are valid and will compile and behave as expected when ticked.
 
-```c++
+```cpp
 class MyClient : public TemplatedBehaviourClient<MyClient>
 {
 public:

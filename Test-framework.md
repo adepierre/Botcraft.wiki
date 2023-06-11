@@ -1,4 +1,4 @@
-# Botcraft tests
+# Botcraft test framework
 
 Botcraft has two types of tests: simple and "online" tests. Simple tests are very similar to what you can find on other C++ projects using Catch2. It's however not really possible to check whether an entity is correctly loaded or a block is correctly mined with these kinds of tests. Hence the development of a custom test framework extending Catch2 to be able to easily perform tests on a Minecraft server.
 

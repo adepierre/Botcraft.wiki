@@ -60,7 +60,7 @@ Here you can track the history of the project from the time I started this page.
 <td>
 <pre>
 
-```c++
+```cpp
 auto tree = Builder<SimpleBehaviourClient>()
     .sequence()
         .inverter()
@@ -77,7 +77,7 @@ auto tree = Builder<SimpleBehaviourClient>()
 <td>
 <pre>
 
-```c++
+```cpp
 auto tree = Builder<SimpleBehaviourClient>("My tree")
     .sequence("Root sequence")
         .inverter().leaf("Foo leaf", Foo) // anonymous inverter applied to named leaf

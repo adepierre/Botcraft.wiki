@@ -4,4 +4,7 @@ Welcome to the home page of the Botcraft Wiki. The goal of this Wiki is not to b
 
 If you have any question, feel free to ask in the [Discussions section](https://github.com/adepierre/Botcraft/discussions) or in the community [discord server](https://discord.gg/wECVsTbjA9).
 
+Pages:
+- [[Changelog|Changelog]]
+
 _PS : don't mind the weird page header title, it's just for the doxygen mirror._

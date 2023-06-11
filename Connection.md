@@ -1,10 +1,12 @@
+# Connection
+
 Botcraft supports both servers in offline and online mode. If the server is in online mode, a valid Microsoft account (legacy Mojang accounts don't work anymore) owning the game is required. The connection is perfomed by the [Connect function](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Game/ConnectionClient.cpp#L20) of the client. Botcraft uses a cache file to avoid asking credentials everytime. Please note that your credentials are never stored in files, only temporary access tokens and player chat certificates are.
 
-# Offline mode
+## Offline mode
 
 If you know the server you want to connect to is in offline mode (i.e. accepting "cracked" clients), a minecraft account is not required. Any login can be used, and ``force_microsoft_account`` must be set to false (it is by default if omitted). In this case, there will be no connection made to authentication server, and no credentials are used.
 
-# Mojang account
+## Mojang account
 
 Mojang accounts don't work anymore since March 10 2022 (see [this article](https://www.minecraft.net/en-us/article/last-call-voluntarily-migrate-java-accounts)) and the corresponding connection functions have been removed in [0670a5bb](https://github.com/adepierre/Botcraft/commit/0670a5bb38e4e3d66c598689012345412f845042).
 
@@ -12,7 +14,7 @@ Mojang accounts don't work anymore since March 10 2022 (see [this article](https
 
 ~~If the cache file exists and has a valid entry for the current login, then the connect function can be called with any string as password, as it won't be used. It must be non empty though, as calling the connect function with an empty password would call the offline connection process otherwise.~~
 
-# Microsoft account
+## Microsoft account
 
 The easiest way to connect with a Microsoft account is to use an empty string as login in the connect function call. Botcraft will contact the microsoft authentication server, and display a link and a code in the console. You'll have to follow the instructions on this link in your browser to connect with the Microsoft account you want to use. Once done, botcraft will store the access token in the cache file for future use.
 

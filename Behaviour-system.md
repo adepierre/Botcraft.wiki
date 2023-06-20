@@ -56,7 +56,7 @@ auto behaviour = Builder<SimpleBehaviourClient>()
 
 The tree can then just be set as the active one of any class deriving from ``TemplatedBehaviourClient`` for the behaviour to be executed on a dedicated thread, without having to worry about concurrent task execution.
 
-If you don't like the behaviour tree system, it's also totally possible to code your behaviour in a more traditional way in a function. Your tree will then just be composed of one leaf calling your function.
+If you don't like the behaviour tree system, it's also totally possible to code your behaviour in a more traditional way in a function. Your tree will then just be composed of one leaf calling your function. There is also a ``SyncAction`` function in ``TemplatedBehaviourClient``that allows you to call any leaf compatible function. Note that this will replace the current tree by a simple one with your leaf and wait for its execution to return: this is a blocking call.
 
 A tree only defines a logic flow, when and which function should be executed. It can thus be shared between multiple clients/bots. Trees are applied to a *context* (in our case a client) to actually perform actions following the defined logic.
 

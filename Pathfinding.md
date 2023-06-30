@@ -27,4 +27,32 @@ Status GoTo(BehaviourClient& client,
 
 Pathfinding works using a good old 1968 [A* algorithm](https://en.wikipedia.org/wiki/A*_search_algorithm). To determine what are the "adjacent nodes" from the current position, the bot will query the world in four directions (North, South, East and West) as well as top and bottom to get a representation of the surroundings in the given direction. Using this representation, it will then check if any of them allow the bot to pass and go to a neighbour block. If so, the new position is added to the list of potential nodes to explore and so on. If at any time either the goal is reached or the search budget is exceeded, a path is constructed from the starting point to the goal using the built adjacency graph.
 
-[WIP]
+The following table presents an example of world representation. A, B and C are block columns (either on X or Z axis depending on the considered neighbour) while rows are the different Y values. Bot is always in A2 (feet) and A1 (head). Empty spaces represents air blocks, o are solid blocks the bot can walk on and ^ is a "climbable" block (such as scaffolding, ladder or water). Question marks are a special case: it represents the highest non-air block in the column below bot feet. It is evaluated only if all blocks from 1 to 5 allow the bot to "fall". If it is evaluated to "climbable" (ladder, vines, water...), then it is also considered as a valid next position. Blocks that can hurt the bot (lava, magma, berry bushes etc...) are considered differently if the bot is in survival or creative mode. In survival, they are considered as blocking, as in creative they are simply seen as regular blocks.
+
+
+In this situation, the bot can either:
+1. Go down one block, going to A3
+2. Move right and fall in B4
+3. Jump over B and fall in C1
+
+|   | A | B | C |
+|---|:-:|:-:|:-:|
+| 0 |   |   |   |
+| 1 | B |   |   |
+| 2 | B |   | o |
+| 3 | ^ |   | o |
+| 4 | o |   | o |
+| 5 | o | o | o |
+| N | ? | ? | ? |
+
+## Advantages and limitations
+
+There is quite surprinsingly some advantages using a 50 years old algorithm instead of something more recent. Main reasons are:
+- it works
+- it's simple, no need to keep an up-to-date navmesh of the chunks or things like that
+- it's reasonably fast: order of magnitude for typical cases is less than 10 ms. Even in edge cases with no path available to reach the goal, it takes at most a few hundreds of ms. Even if it's slow for a computer function to run, it's negligible regarding the time the bot will actually walk the path
+
+But obviously there are also some limitations:
+- all valid transitions between a position and its neighbours must be entered manually
+- the grid only has a resolution of one block. It means that if a block is solid (i.e. has a collider) the bot considers it can walk on top of the full block. This is not always true, with many Minecraft blocks having colliders smaller than a full block (for example, a carpet has a very small height, and the bot will plan the trajectory as if it were 0.94 higher than its real position when standing on the carpet). This case also happens for "higher than 1" blocks such as walls and fences. They are considered as regular solid cubes, which will lead to false possible routes in the path.
+- blocks that can have different status can't be distinguished. It's the case for example with fence gates, that can either be solid or "air" depending on their open state: they will always be considered close (could be open too, it's arbitrary).

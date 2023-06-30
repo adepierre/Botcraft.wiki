@@ -49,7 +49,7 @@ In this situation, the bot can either:
 
 There is quite surprinsingly some advantages using a 50 years old algorithm instead of something more recent. Main reasons are:
 - it works
-- it's simple, no need to keep an up-to-date navmesh of the chunks or things like that
+- it's simple, no need to keep an up-to-date realtime navmesh of the chunks or things like that
 - it's reasonably fast: order of magnitude for typical cases is less than 10 ms. Even in edge cases with no path available to reach the goal, it takes at most a few hundreds of ms. Even if it's slow for a computer function to run, it's negligible regarding the time the bot will actually walk the path
 
 But obviously there are also some limitations:

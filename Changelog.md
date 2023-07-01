@@ -2,6 +2,22 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 07/23: misc improvements update
+
+- add new enum stringifyer utils to convert enum values to string at compile-time
+- new blackboard visual debugger next to behaviour tree one
+- pathfinding improvements:
+    - dedicated [wiki page](https://github.com/adepierre/Botcraft/wiki/Pathfinding)
+    - fix pathfinding in creative mode
+    - survival and creative pathfinding differ (e.g. survival will avoid magma/lava blocks)
+    - no more "walking on water"
+    - changing walking speed now also change climbing speed
+- merge [#104](https://github.com/adepierre/Botcraft/pull/104) for automatic block placement face detection
+- switching protocolCraft from static to shared lib
+- wiki pages will now be mirrored in the documentation
+- better looking readme with new logo
+- fix crash when sending chat messages with more than 15 characters
+
 ## 06/23: plugin update
 
 - add plugin system to protocolCraft for mod support, see the [plugin repo](https://github.com/adepierre/protocolcraft-plugin) and the [wiki page](https://github.com/adepierre/Botcraft/wiki/Mod-support)

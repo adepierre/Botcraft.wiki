@@ -76,7 +76,7 @@ blackboard.Set<short>("DEBUG.my_short_value", my_short_value);
 blackboard.Set<MyCustomClass>("my_class", object_of_my_class);
 ```
 
-As there is no standard way to convert any object to string in C++, you will need to register any non already present types at runtime. A list of already registered types can be found in [StdAnyUtilities.cpp](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Utilities/StringUtilities.cpp) in the definition of ``registered_types``. Here is an example on how to register any custom type:
+As there is no standard way to convert any object to string in C++, you will need to register any non already present types at runtime. A list of already registered types can be found in [StdAnyUtilities.cpp](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Utilities/StdAnyUtilities.cpp) in the definition of ``registered_types``. Here is an example on how to register any custom type:
 
 ```cpp
 Botcraft::Utilities::AnyParser::RegisterType<MyCustomClass>([](const std::any& f) {

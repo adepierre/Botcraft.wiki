@@ -62,9 +62,35 @@ A tree only defines a logic flow, when and which function should be executed. It
 
 ## Behaviour debugger UI
 
-When compiled with BOTCRAFT_USE_OPENGL_GUI=ON and BOTCRAFT_USE_IMGUI=ON, a tree debugger window is automatically added to the GUI. It can be opened/closed at any time by pressing B.
+When compiled with BOTCRAFT_USE_OPENGL_GUI=ON and BOTCRAFT_USE_IMGUI=ON, a debugger window is automatically added to the GUI. It can be opened/closed at any time by pressing B. It is composed of two main components: a blackboard window and a tree view.
 
 ![Botcraft behaviour debugger](https://raw.githubusercontent.com/adepierre/Botcraft/master/Visuals/btree_debugger.gif)
+
+### Blackboard debugger
+
+The blackboard window shows all values currently inside the blackboard in real-time. All Botcraft default tasks will save their parameters in the blackboard before running, allowing easier debugging using this window. However, its use is not limited to tasks. You could use it anywhere in your code to have a real-time display of any value during bot execution. Here are examples on how to set values in the blackboard:
+
+```cpp
+blackboard.Set<int>("DEBUG.FOLDER.my_int_value", my_int_value);
+blackboard.Set<short>("DEBUG.my_short_value", my_short_value);
+blackboard.Set<MyCustomClass>("my_class", object_of_my_class);
+```
+
+As there is no standard way to convert any object to string in C++, you will need to register any non already present types at runtime. A list of already registered types can be found in [StdAnyUtilities.cpp](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Utilities/StringUtilities.cpp) in the definition of ``registered_types``. Here is an example on how to register any custom type:
+
+```cpp
+Botcraft::Utilities::AnyParser::RegisterType<MyCustomClass>([](const std::any& f) {
+    std::string output = "";
+    const MyCustomClass& v = std::any_cast<const MyCustomClass&>(f);
+    // Convert v to string and store it in output
+    return output;
+});
+```
+
+Once registered, this function will be automatically called whenever the blackboard debugger needs to display a value of type ``MyCustomClass``.
+
+
+### Tree view
 
 You can navigate in the tree using right click and zoom by scrolling. Pressing F will alternatively focus on the currently hovered node or fit to see full tree.
 

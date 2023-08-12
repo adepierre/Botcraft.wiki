@@ -2,6 +2,19 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 08/23: World eating update
+
+- add new full example: world eater. See dedicated [wiki page](https://github.com/adepierre/Botcraft/wiki/World-Eater-example)
+- better caching in github action build process
+- fix compilation for 1.19.1 and 1.19.2
+- better pathfinding
+    - add sprinting ability
+    - speed is automatically calculated from sprint and beacon speed effect if not specified
+    - new parameter to specify min distance on X/Z plane only when using GoTo function
+    - add ability to detect some changes in the terrain while pathfinding to avoid falling if a block has been removed
+- add max item durability information for tools
+- add IsWaterLogged function to blockstate
+
 ## 07/23: misc improvements update
 
 - add new enum stringifyer utils to convert enum values to string at compile-time

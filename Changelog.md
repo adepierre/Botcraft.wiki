@@ -2,6 +2,15 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 09/23: Misc fixes
+
+- fix chest interactions for versions < 1.17
+- fix world not loaded when example 7 is used with only 1 bot
+- fix catch2 and glfw dependencies not found on NixOS
+- fix automatic build process notifications
+- fix biomes being incorrect in versions > 1.19.2
+- add version comment to document all PROTOCOL_VERSION preprocessor
+
 ## 08/23: World eating update
 
 - add new full example: world eater. See dedicated [wiki page](https://github.com/adepierre/Botcraft/wiki/World-Eater-example)

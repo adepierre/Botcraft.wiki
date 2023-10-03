@@ -2,6 +2,27 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 10/23: World Update
+
+- 1.20.2 support
+- **BREAKING** big refactoring of World class
+  - class is now fully thread-safe, no more mutex to lock when using it
+  - chunk loading time has been optimized (see table below for details)
+  - RAM usage of loaded chunks has been highly reduced (-32% when compiled with GUI support, -46% otherwise)
+  - GetBlock directly returns a Blockstate* instead of a Block instance
+  - shared world works even if bots are not loading the same area (still require to be in the same dimension)
+- refactoring of github build actions
+- fix smithing inventory layout for 1.20+
+- fix biome loading for versions < 1.18
+- fix online tests for versions > 1.12.2 and < 1.18
+- remove entity collision check before block placing attempt
+
+(same hardware, same 1.20.1 world, average of 10 runs of 453 chunks).
+| Botcraft version                                   | September  |  October   |
+|----------------------------------------------------|------------|------------|
+| Average chunk loading time, compiled with GUI (ms) | 3.76 ± 1.2 | 1.99 ± 0.9 |
+| Average chunk loading time, compiled w/o GUI (ms)  | 3.33 ± 0.7 | 1.26 ± 0.4 |
+
 ## 09/23: Misc fixes
 
 - fix chest interactions for versions < 1.17

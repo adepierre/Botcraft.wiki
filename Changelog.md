@@ -2,6 +2,19 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 11/23: Thread-safety and RAM optimisation
+
+- big RAM optimisation when compiled without GUI support (<5 Mb for AFK bots, <(30 + 60 * num loaded worlds) Mb for non-AFK bots)
+- Rework some classes to make them thread-safe:
+  - EntitiesManager
+  - LocalPlayer
+  - InventoryManager
+- add UUID to entities
+- add connected player name list to ManagersClient
+- fix crash when minimizing OpenGL window
+- fix pathfinding when exceeding search budget
+- many small typos and consistency fixes
+
 ## 10/23: World Update
 
 - 1.20.2 support

@@ -2,6 +2,15 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 12/23
+
+- fix crash when minimizing OpenGL window
+- fix compilation for 1.12.2
+- add dynamic size support to entities (slime/player poses)
+- fix protocolCraft typo and wrong packet ID for 1.14-1.14.4
+- add attribute support to entities
+- add wall/fence/fence gate to blockstate data
+
 ## 11/23: Thread-safety and RAM optimisation
 
 - big RAM optimisation when compiled without GUI support (<5 Mb for AFK bots, <(30 + 60 * num loaded worlds) Mb for non-AFK bots)
@@ -11,7 +20,6 @@ Here you can track the history of the project from the time I started this page.
   - InventoryManager
 - add UUID to entities
 - add connected player name list to ManagersClient
-- fix crash when minimizing OpenGL window
 - fix pathfinding when exceeding search budget
 - many small typos and consistency fixes
 

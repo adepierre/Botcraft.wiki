@@ -4,6 +4,8 @@ Here you can track the history of the project from the time I started this page.
 
 ## 12/23
 
+- add support for 1.20.4
+- add support for 1.20.3
 - fix crash when minimizing OpenGL window
 - fix compilation for 1.12.2
 - add dynamic size support to entities (slime/player poses)

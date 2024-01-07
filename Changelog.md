@@ -2,6 +2,16 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 01/24: Physics Update
+
+- new vanilla physics system to replace the old one, see [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics)
+- blockstates have new properties that can be checked for physics related blocks
+- **POTENTIALLY BREAKING** pathfinding uses the new physics
+- **BREAKING** moving game mode and related properties (flying ability, invulnerability...) from ManagersClient to LocalPlayer
+- **BREAKING** StartSprinting and StopSprinting have been replaced by a bool in GoTo function
+- **BREAKING** GoTo function signature has changed, speed parameter is now a multiplicative boost instead of an absolute value
+- ManagersClient has a direct GetLocalPlayer without needing to call GetEntityManager first
+
 ## 12/23
 
 - add support for 1.20.4

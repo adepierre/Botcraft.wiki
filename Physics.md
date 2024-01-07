@@ -15,4 +15,5 @@ Right now the two most notable missing features are firework boosting when flyin
 ## Can I use the old system instead ?
 
 Short answer : no, not with latest botcraft version.
+
 Long answer : each physics system requires a custom pathfinding/navigation system to work with. I don't want to have to maintain two different physics system (one of them being a nightmare) with two different navigation systems.

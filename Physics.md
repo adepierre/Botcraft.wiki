@@ -10,3 +10,9 @@ That's why as of January 2024, this system has been replaced with a brand new on
 As of writing, the new system does not have extensive tests to check that every little edge case is 100% vanilla like. Minecraft physics system is just awful to read and follow, and has hundreds of very specific situations (can you guess how fast you should move if you are sneaking on a waterlogged slab placed on soul sand with your head in powder snow and with swift sneak II, depth strider I and dolphin's grace ?). However, it should be at least on par with the previous one: everything supported before is still working.
 
 Right now the two most notable missing features are firework boosting when flying with elytra and automatically stepping up when walking toward a slab. Future updates will focus on adding them as well as more and more tests with the goal to be as close to vanilla physics as possible (at least for the player, entity riding is not planned, sorry if your dream is to have camel mounted bots).
+
+
+## Can I use the old system instead ?
+
+Short answer : no, not with latest botcraft version.
+Long answer : each physics system requires a custom pathfinding/navigation system to work with. I don't want to have to maintain two different physics system (one of them being a nightmare) with two different navigation systems.

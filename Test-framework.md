@@ -75,3 +75,8 @@ botcraft_online_tests "test name"
 ```bash
 botcraft_online_tests -# [#filename]
 ```
+
+### Run tick-accurate physics tests (disabled by default)
+```bash
+botcraft_online_tests [.physics]
+```

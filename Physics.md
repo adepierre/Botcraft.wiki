@@ -11,7 +11,7 @@ As of writing, the new system does have some tests to check that the physics is 
 
 Right now almost all abilities are implemented (including rocket boosting when gliding, blocking stepping down when sneaking etc...). Entity riding is not though, and is currently not planned to be added. Sorry if your dream is to have camel mounted bots).
 
-Tests to specifically check for physics compliance with Minecraft vanilla client are disabled by default. They can be run using this command:
+Tests to specifically check for physics compliance with Minecraft vanilla client can be found [here](https://github.com/adepierre/Botcraft/blob/master/tests/botcraft_online/src/tests/physics.cpp) and are disabled by default. They can be run using this command:
 ```bash
 botcraft_online_tests [.physics]
 ```

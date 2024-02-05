@@ -7,9 +7,9 @@ Botcraft used to have a custom physics system to perform client side player posi
 
 That's why as of January 2024, this system has been replaced with a brand new one, trying to reproduce Minecraft vanilla player physics with 100% accuracy. It is based on the physics of 1.20.2 and will evolve with the game for future versions. At this point, I am not sure if I will have the motivation to port it back for all older supported versions. It means that your bot will move with 1.20 physics even if you compile botcraft for 1.12.2.
 
-As of writing, the new system does not have extensive tests to check that every little edge case is 100% vanilla like. Minecraft physics system is just awful to read and follow, and has hundreds of very specific situations (can you guess how fast you should move if you are sneaking on a waterlogged slab placed on soul sand with your head in powder snow and with swift sneak II, depth strider I and dolphin's grace ?). However, it should be at least on par with the previous one: everything supported before is still working.
+As of writing, the new system does have some tests to check that the physics is vanilla-like for each and every tick. However, Minecraft physics system is just awful to read and follow, and has hundreds of very specific situations (can you guess how fast you should move if you are sneaking on a waterlogged slab placed on soul sand with your head in powder snow and with swift sneak II, depth strider I and dolphin's grace ?). Some specific cases might differ a little and will be considered as bug and fixed when found.
 
-Right now the two most notable missing features are firework boosting when flying with elytra and automatically stepping up when walking toward a slab. Future updates will focus on adding them as well as more and more tests with the goal to be as close to vanilla physics as possible (at least for the player, entity riding is not planned, sorry if your dream is to have camel mounted bots).
+Right now almost all abilities are implemented (including rocket boosting when gliding, blocking stepping down when sneaking etc...). Entity riding is not though, and is currently not planned to be added. Sorry if your dream is to have camel mounted bots).
 
 
 ## Can I use the old system instead ?

@@ -2,6 +2,20 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 02/24: Accurate physics update
+
+- collision shapes added to Block_info.json asset file for blocks that have different collision/rendering shapes
+- add ability to have different solid state for same blockstate with different properties (fence gate, snow layers...)
+- add vanilla-accurate offsets for bamboo/dripstone colliders
+- fix efficiency/aqua affinity enchantment detection when computing digging time
+- fix sneaking speed
+- fix crash when non-vanilla server asks to close player inventory
+- vanilla-like jump/start/stop flying (creative and elytra) in physics
+- add rocket boosting to physics when gliding with elytra
+- fix collision bug when colliding on X and Z in the same tick
+- add automatic step-up when walking toward small blocks (ex. slab)
+- add tests to validate parity with vanilla physics
+
 ## 01/24: Physics Update
 
 - new vanilla physics system to replace the old one, see [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics)

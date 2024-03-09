@@ -2,6 +2,15 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 03/24: Pathfinding update
+
+- Improved pathfinding algorithm to handle blocks with different height (carpets, snow layers, wall, fences...)
+- Switch light block state to not solid
+- Fix compilation for 1.15.2 < versions < 1.19
+- Fix crash when loading NBT metadata on entity for versions 1.20.2+
+- Fix dimension properties loading for 1.18.2 < versions < 1.20.2
+- Improve error message when trying to access a missing blackboard key
+
 ## 02/24: Accurate physics update
 
 - collision shapes added to Block_info.json asset file for blocks that have different collision/rendering shapes

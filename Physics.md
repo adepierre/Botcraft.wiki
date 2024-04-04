@@ -1,7 +1,7 @@
 # Physics
 
 Botcraft used to have a custom physics system to perform client side player position update. It was fast and simple, and the physics was good enough to _feel_ "Minecraft like" in most situations. However, it had two problems:
-1. some non-vanilla server implementations are performing server side physics and will kick the client if it doesn't exacly match vanilla client physics
+1. some non-vanilla server implementations are performing server side physics and will kick the client if it doesn't exactly match vanilla client physics
 2. most of edge cases that you encounter quite rarely were simply ignored (things like bouncing on a slime block, being stuck in a cobweb etc...)
 
 

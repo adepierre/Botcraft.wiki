@@ -2,6 +2,16 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 04/24
+
+- Add a new GoToDouble task to go to arbitrary X/Z world position instead of just blocks center
+- Improve physics accuracy regarding vanilla game from 1e-4 to 1e-6
+- Fix wall colliders for 1.12.2 as best as possible
+- Fix slot swapping task when source slot == destination slot
+- Fix physics not being applied to the player in case of multiple login for the same client (non vanilla servers)
+- Fix chat not being written properly to protocol for versions > 1.20.2
+- Fix some issues in github actions
+
 ## 03/24: Pathfinding update
 
 - Improved pathfinding algorithm to handle blocks with different height (carpets, snow layers, wall, fences...)

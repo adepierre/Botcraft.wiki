@@ -2,6 +2,16 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 05/24
+
+- Support for 1.20.5 and 1.20.6
+- Fix assets copy issues when cmake is not in path
+- Fix physics in powder snow
+- Add max durability info to all items
+- Fix reconfigure cmake error when using local openssl
+- Refactoring of particle and recipes system in protocolCraft
+- Fix warning log when slime entities are created
+
 ## 04/24
 
 - Add a new GoToDouble task to go to arbitrary X/Z world position instead of just blocks center

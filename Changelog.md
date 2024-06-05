@@ -2,6 +2,15 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 06/24 : ProtocolCraft refactoring (Part I)
+
+- huge refactoring in protocolCraft code to simplify packets definition and reduce human errors
+- add missing current dimension getter to World class
+- add missing 1.20.5+ entity Poses
+- fix error in potion Component types
+- fix protocol issue for 1.20.4
+- fix various compilers warning
+
 ## 05/24
 
 - Support for 1.20.5 and 1.20.6

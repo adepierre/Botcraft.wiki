@@ -10,6 +10,7 @@ Here you can track the history of the project from the time I started this page.
 - fix error in potion Component types
 - fix protocol issue for 1.20.4
 - fix various compilers warning
+- add support for 1.21
 
 ## 05/24
 

@@ -2,6 +2,17 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 07/24 : ProtocolCraft refactoring (Part II)
+
+- moving most of protocolCraft packets/types to the new autorserializable format
+- fix compilation for 1.19.2/3
+- allow chaining setters for protocolCraft types/packets (foo.SetA().SetB().SetC())
+- fix dimension data loading for 1.16/1.16.1
+- fix wrong Handle hiding in botcraft Client class hierarchy
+- add vanilla like behaviour upon receiving a PlayerPosition packet
+- fix wrong rendering type for mangrove_leaves causing tnt entity crash
+- switch to use static MSVC runtime instead of Microsoft dll
+
 ## 06/24 : ProtocolCraft refactoring (Part I)
 
 - huge refactoring in protocolCraft code to simplify packets definition and reduce human errors

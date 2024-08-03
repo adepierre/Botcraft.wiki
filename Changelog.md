@@ -2,6 +2,18 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 08/24
+
+- fix example 5 crash
+- reduce connection time by ~99.3%
+- fix crash when non-vanilla server send very big packet
+- set default animation value for block interaction to true instead of false
+- add HasItem and SetItemInHand tasks with item Id values in addition to item name versions
+- world now returns air block instead of nullptr in case of loaded but empty section
+- improve dig task with exact vanilla-like range check
+- **BREAKING** add a new ``allow_pathfinding`` option to Dig task
+- **BREAKING** add a new ``sync_to_server`` option to LookAt task
+
 ## 07/24 : ProtocolCraft refactoring (Part II)
 
 - moving most of protocolCraft packets/types to the new autorserializable format

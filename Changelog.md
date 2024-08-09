@@ -4,6 +4,7 @@ Here you can track the history of the project from the time I started this page.
 
 ## 08/24
 
+- add support for 1.21.1
 - fix example 5 crash
 - reduce connection time by ~99.3%
 - fix crash when non-vanilla server send very big packet

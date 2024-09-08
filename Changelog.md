@@ -2,6 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 09/24
+
+- fix world->GetBlockstate for 1.12.2
+- fix server sometimes never stopping due to deadlock when running online tests
+- add support for tick rate change for versions > 1.20.2
+
 ## 08/24
 
 - add support for 1.21.1

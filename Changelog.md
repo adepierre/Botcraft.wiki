@@ -2,6 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 10/24
+- Fix compilation for 1.12.2
+- Fix issue with very largeg int in json
+- Fix race condition in Connect method
+- Add new GetVolume function to AABB class
+
 ## 09/24
 
 - fix world->GetBlockstate for 1.12.2

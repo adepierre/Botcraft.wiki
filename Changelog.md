@@ -2,6 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 11/24
+- Add support for 1.21.2
+- Add support for 1.21.3
+- Refactor protocolCraft to simplify fields declaration
+- Fix wolf armor stack size
+
 ## 10/24
 - Fix compilation for 1.12.2
 - Fix issue with very largeg int in json

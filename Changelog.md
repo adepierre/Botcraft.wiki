@@ -2,6 +2,10 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 12/24
+- Add support for 1.21.4
+- Exceptions in autoserialized classes in protocolCraft now have detailed stacktrace
+
 ## 11/24
 - Add support for 1.21.2
 - Add support for 1.21.3

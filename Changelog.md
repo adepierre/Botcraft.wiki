@@ -6,6 +6,7 @@ Here you can track the history of the project from the time I started this page.
 - Add support for 1.21.4
 - Exceptions in autoserialized classes in protocolCraft now have detailed stacktrace
 - Fix crash when loading a wolf with armor
+- Small mining tool fixes in data
 
 ## 11/24
 - Add support for 1.21.2

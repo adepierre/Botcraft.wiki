@@ -39,7 +39,7 @@ void ManagersClient::Handle(ProtocolCraft::ClientboundCustomPayloadPacket& msg)
 
 ## Application code
 
-If the plugin approach does not fit your usecase, it's still possible to use a more manual solution. In this case, your packet structure will be defined directly in your application code instead of a plugin, inheriting ProtocolCraft::NetworkType. You need to implement functions to read, write and serialize to json your custom packet.
+If the plugin approach does not fit your usecase, it's still possible to use a more manual solution. In this case, you can either implement the parsing manually (using protocolCraft atomic ReadData function) or define a packet structure directly in your application code instead of a plugin, inheriting ProtocolCraft::NetworkType. You can check how a type is defined in protocolCraft.
 
 Once done, you can read data like that:
 ```cpp

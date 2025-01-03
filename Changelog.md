@@ -2,6 +2,11 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 01/25
+- Update physics for 1.21.4 (removed sprint crouching)
+- Fix crash when loading a sniffer entity
+- Add an undocumented parameter to protocolCraft exclusively used in Sniffcraft
+
 ## 12/24
 - Add support for 1.21.4
 - Exceptions in autoserialized classes in protocolCraft now have detailed stacktrace

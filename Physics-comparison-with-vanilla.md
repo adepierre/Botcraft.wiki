@@ -6,7 +6,7 @@ It works by comparing the trajectories of a vanilla client and a botcraft client
 
 (if you are viewing this page from the doxygen documentation, it may not be up-to-date, please refer to the [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for the latest version)
 ## 1.21.4
-Last run on 05-03-2025 23:19, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](https://github.com/adepierre/Botcraft/tree/af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1)
+Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](https://github.com/adepierre/Botcraft/tree/af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1)
 
 
 <details>
@@ -30,7 +30,7 @@ Last run on 05-03-2025 23:19, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 
 |  | 1e-03 | 1e-06 |
 |---|---|---|
-| forward | ❌ | ❌ |
+| forward | ✔ | ✔ |
 | backward | ✔ | ✔ |
 | right | ✔ | ✔ |
 | left | ✔ | ✔ |
@@ -68,7 +68,8 @@ Last run on 05-03-2025 23:19, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 |---|---|---|
 | on the spot | ✔ | ✔ |
 | forward | ✔ | ✔ |
-| backward || right | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
 | left | ✔ | ✔ |
 
 

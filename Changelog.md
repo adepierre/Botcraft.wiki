@@ -2,7 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
-## 20/25
+## 03/25 : Physics testing update
+- New system to automatically compare botcraft physics against vanilla client for supported versions
+- Physics parity reports can be checked [here](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla)
+- Fix double tap not starting sprinting in physics (can be disabled in PhysicsManager)
+
+## 02/25
 - Fix compilation for 1.14.4 when detailed parsing is enabled
 - Fix physics when sprinting while not on ground
 

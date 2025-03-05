@@ -10,7 +10,7 @@ Botcraft has an integrated test system to automatically compare and check the co
 
 If you are interested, all trajectories files are stored [here](https://github.com/adepierre/Botcraft/tree/master/tests/botcraft_online/physics_trajectories/raw_trajectories). Each trajectory is associated with a NBT structure that is loaded in the world (the environment in which the bot moves during this test). The structures are stored [here](https://github.com/adepierre/Botcraft/tree/master/tests/botcraft_online/runtime/structures).
 
-## Raw trajectory format
+# Raw trajectory format
 
 Raw trajectories are stored in a custom format file which is mostly a csv with headers. The format is the following (line per line):
 - ``test min version`` --> only execute this test if the game version is >= to this value (or if this line is empty)

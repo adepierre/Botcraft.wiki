@@ -39,7 +39,7 @@ The nbt filename must match the name given in the C++ code (spaces are replaced 
 
 ### Test status
 
-Before each test and subtest structure, a beacon is added, indicating the status of the test: green for passing, red for failing, orange for expected failing (test used to track a known bug for example) and yellow for currently running.
+Before each test and subtest structure, a beacon is added, indicating the status of the test: green for passing, red for failing, orange for expected failing (test used to track a known bug for example) and yellow for currently running. An additional gray beacon is also technically possible if the test has been skipped (currently only used for physics tests).
 
 _The four possible test status indicator_
 
@@ -75,6 +75,12 @@ botcraft_online_tests "test name"
 ```bash
 botcraft_online_tests -# [#filename]
 ```
+
+## Physics tests
+
+Botcraft has a dedicated test system (based on the test framework described above) to validate the physics implementation against Minecraft vanilla physics. If you want to know more, you can check the dedicated [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics).
+
+Physics tests are disabled by default and won't run unless specified when running the test executable. They require some specific trajectory files that need to be generated first by running a vanilla client, and it's usually not advised to run these tests unless you explicitely work on the physics system.
 
 ### Run tick-accurate physics tests (disabled by default)
 ```bash

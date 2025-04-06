@@ -2,6 +2,13 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 04/25
+- fix crash with splash potions
+- fix some wrong components structure in protocolCraft
+- add support for 1.21.5
+- new contains() function in blackboard to check for the existence of a key
+- better parsing exception logging
+
 ## 03/25 : Physics testing update
 - New system to automatically compare botcraft physics against vanilla client for supported versions
 - Physics parity reports can be checked [here](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla)

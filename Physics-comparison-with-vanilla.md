@@ -5,6 +5,131 @@ This page contains the reports of the automated physics tests for all supported 
 It works by comparing the trajectories of a vanilla client and a botcraft client in a given configuration with the same player inputs (keyboard and mouse). A checkmark means that for all the ticks the difference between the position of the botcraft bot and the vanilla client was below the threshold. A cross means the position was too far away from the vanilla one. For more informations on the automated physics tests, you can check the physics [wiki page](https://github.com/adepierre/Botcraft/wiki).
 
 (if you are viewing this page from the doxygen documentation, it may not be up-to-date, please refer to the [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for the latest version)
+## 1.21.5
+Last run on 06-04-2025 22:22, commit [1e061b4cd7448e9114de6db11b921805d039c9c8](https://github.com/adepierre/Botcraft/tree/1e061b4cd7448e9114de6db11b921805d039c9c8)
+
+
+<details>
+<summary>Test results</summary>
+
+
+#### fall on
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| concrete | ✔ | ✔ |
+| wall | ✔ | ✔ |
+| soul_sand | ✔ | ✔ |
+| slime | ❌ | ❌ |
+| cobweb | ✔ | ✔ |
+| cauldron | ✔ | ✔ |
+| hopper | ✔ | ✔ |
+
+
+#### walk on concrete
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ❌ | ❌ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward right | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+| backward left | ✔ | ✔ |
+| backward right | ✔ | ✔ |
+
+
+#### walk on concrete#sprint
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on concrete#sneak
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+| forward swift sneak III | ✔ | ✔ |
+
+
+#### walk on concrete#jump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| on the spot | ✔ | ✔ |
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on ice
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on soul sand
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward soul speed III | ✔ | ✔ |
+
+
+#### jump bump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| creative long press | ✔ | ✔ |
+| creative short press sparse | ✔ | ✔ |
+| creative short press close | ❌ | ❌ |
+| survival long press | ✔ | ✔ |
+| survival spam | ✔ | ✔ |
+
+
+#### block transition
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| sneak small step down | ✔ | ✔ |
+| sneak big step down | ✔ | ✔ |
+| step up crouching under block | ✔ | ✔ |
+| back and forth soul sand | ✔ | ✔ |
+
+
+#### collisions
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| south | ✔ | ✔ |
+| north | ✔ | ✔ |
+| east | ✔ | ✔ |
+| west | ✔ | ✔ |
+| south facing east | ✔ | ✔ |
+| north facing east | ✔ | ✔ |
+| east facing east | ✔ | ✔ |
+| west facing east | ✔ | ✔ |
+
+</details>
+
 ## 1.21.4
 Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](https://github.com/adepierre/Botcraft/tree/af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1)
 
@@ -129,4 +254,5 @@ Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 

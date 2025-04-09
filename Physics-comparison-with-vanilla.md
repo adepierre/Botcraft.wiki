@@ -130,8 +130,9 @@ Last run on 06-04-2025 22:22, commit [1e061b4cd7448e9114de6db11b921805d039c9c8](
 
 </details>
 
+
 ## 1.21.4
-Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](https://github.com/adepierre/Botcraft/tree/af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1)
+Last run on 09-04-2025 16:26, commit [1e061b4cd7448e9114de6db11b921805d039c9c8](https://github.com/adepierre/Botcraft/tree/1e061b4cd7448e9114de6db11b921805d039c9c8)
 
 
 <details>
@@ -155,7 +156,7 @@ Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 
 |  | 1e-03 | 1e-06 |
 |---|---|---|
-| forward | ✔ | ✔ |
+| forward | ❌ | ❌ |
 | backward | ✔ | ✔ |
 | right | ✔ | ✔ |
 | left | ✔ | ✔ |
@@ -216,7 +217,7 @@ Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 | backward | ✔ | ✔ |
 | right | ✔ | ✔ |
 | left | ✔ | ✔ |
-| forward swift sneak III | ✔ | ✔ |
+| forward soul speed III | ✔ | ✔ |
 
 
 #### jump bump
@@ -254,5 +255,4 @@ Last run on 05-03-2025 23:37, commit [af79de3fc216bf9e2bc43a5b794d7f48c43fb4d1](
 | west facing east | ✔ | ✔ |
 
 </details>
-
 

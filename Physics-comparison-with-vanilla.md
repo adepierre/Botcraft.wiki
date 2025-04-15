@@ -132,6 +132,7 @@ Last run on 06-04-2025 22:22, commit [1e061b4cd7448e9114de6db11b921805d039c9c8](
 
 
 
+
 ## 1.21.4
 Last run on 09-04-2025 16:48, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -240,6 +241,131 @@ Last run on 09-04-2025 16:48, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | sneak big step down | ✔ | ✔ |
 | step up crouching under block | ✔ | ✔ |
 | back and forth soul sand | ✔ | ✔ |
+
+
+#### collisions
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| south | ✔ | ✔ |
+| north | ✔ | ✔ |
+| east | ✔ | ✔ |
+| west | ✔ | ✔ |
+| south facing east | ✔ | ✔ |
+| north facing east | ✔ | ✔ |
+| east facing east | ✔ | ✔ |
+| west facing east | ✔ | ✔ |
+
+</details>
+
+
+## 1.17.1
+Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
+
+
+<details>
+<summary>Test results</summary>
+
+
+#### fall on
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| concrete | ✔ | ✔ |
+| wall | ✔ | ✔ |
+| soul_sand | ✔ | ✔ |
+| slime | ❌ | ❌ |
+| cobweb | ✔ | ✔ |
+| cauldron | ✔ | ✔ |
+| hopper | ✔ | ✔ |
+
+
+#### walk on concrete
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ❌ | ❌ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward right | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+| backward left | ✔ | ✔ |
+| backward right | ✔ | ✔ |
+
+
+#### walk on concrete#sprint
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on concrete#sneak
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+
+
+#### walk on concrete#jump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| on the spot | ✔ | ✔ |
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on ice
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on soul sand
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward soul speed III | ❌ | ❌ |
+
+
+#### jump bump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| creative long press | ✔ | ✔ |
+| creative short press sparse | ✔ | ✔ |
+| creative short press close | ✔ | ✔ |
+| survival long press | ✔ | ✔ |
+| survival spam | ✔ | ✔ |
+
+
+#### block transition
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| sneak small step down | ✔ | ✔ |
+| sneak big step down | ✔ | ✔ |
+| step up crouching under block | ✔ | ✔ |
+| back and forth soul sand | ❌ | ❌ |
 
 
 #### collisions

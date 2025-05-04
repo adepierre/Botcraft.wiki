@@ -2,6 +2,16 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 05/25
+- **BREAKING** add allow_pathfinding boolean parameter to PlaceBlock task
+- **BREAKING** replace all "Message" reference to "Packet" for consistency
+- **BREAKING** replace "Play" with "Game" in the protocol hierarchy for consistency
+- fix compilation error due to enum of type char with negative values
+- remove some debug logs spamming at INFO level
+- fix linux not finding shared libraries in same folder
+- wait for onGround being set to true before collecting the vanilla physics trajectories
+- fix Dig task when block may change while being mined
+
 ## 04/25
 - fix crash with splash potions
 - fix some wrong components structure in protocolCraft

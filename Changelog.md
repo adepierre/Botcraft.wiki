@@ -2,6 +2,11 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 06/25
+- fix yaw/pitch being swapped in ClientboundMoveEntityPacketRot
+- fix some components implementation for 1.21.4+
+- updating submodules with newer versions (improving compatibility with newer cmake versions)
+
 ## 05/25
 - **BREAKING** add allow_pathfinding boolean parameter to PlaceBlock task
 - **BREAKING** replace all "Message" reference to "Packet" for consistency

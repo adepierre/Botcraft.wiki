@@ -2,6 +2,11 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 07/25
+- add compatibility for 1.21.6 and 1.21.7
+- fix some race conditions in entities metadata loading
+- new test to track a known bug with hashed slots calculation
+
 ## 06/25
 - fix yaw/pitch being swapped in ClientboundMoveEntityPacketRot
 - fix some components implementation for 1.21.4+

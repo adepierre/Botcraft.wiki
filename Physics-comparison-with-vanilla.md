@@ -130,8 +130,9 @@ Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 
 </details>
 
+
 ## 1.21.5
-Last run on 02-06-2025 18:48, commit [ff13b5a72081908c708558c80d5c80297ace7b01](https://github.com/adepierre/Botcraft/tree/ff13b5a72081908c708558c80d5c80297ace7b01)
+Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
 
 <details>
@@ -254,8 +255,6 @@ Last run on 02-06-2025 18:48, commit [ff13b5a72081908c708558c80d5c80297ace7b01](
 | west facing east | ✔ | ✔ |
 
 </details>
-
-
 
 ## 1.21.4
 Last run on 05-06-2025 07:13, commit [ff13b5a72081908c708558c80d5c80297ace7b01](https://github.com/adepierre/Botcraft/tree/ff13b5a72081908c708558c80d5c80297ace7b01)
@@ -381,6 +380,7 @@ Last run on 05-06-2025 07:13, commit [ff13b5a72081908c708558c80d5c80297ace7b01](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 ## 1.21.1
@@ -512,6 +512,7 @@ Last run on 13-05-2025 01:07, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.21
 Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -636,6 +637,7 @@ Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -776,6 +778,7 @@ Last run on 08-05-2025 23:47, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.17.1
 Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -910,6 +913,7 @@ Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 
 
 
+
 ## 1.12.2
 Last run on 17-04-2025 02:50, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -1032,6 +1036,7 @@ Last run on 17-04-2025 02:50, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 

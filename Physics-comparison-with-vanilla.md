@@ -5,6 +5,131 @@ This page contains the reports of the automated physics tests for all supported 
 It works by comparing the trajectories of a vanilla client and a botcraft client in a given configuration with the same player inputs (keyboard and mouse). A checkmark means that for all the ticks the difference between the position of the botcraft bot and the vanilla client was below the threshold. A cross means the position was too far away from the vanilla one. For more informations on the automated physics tests, you can check the physics [wiki page](https://github.com/adepierre/Botcraft/wiki).
 
 (if you are viewing this page from the doxygen documentation, it may not be up-to-date, please refer to the [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for the latest version)
+## 1.21.8
+Last run on 18-07-2025 10:05, commit [ec4db7c8ae72fb3c3a07a0e114e4c332e0057150](https://github.com/adepierre/Botcraft/tree/ec4db7c8ae72fb3c3a07a0e114e4c332e0057150)
+
+
+<details>
+<summary>Test results</summary>
+
+
+#### fall on
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| concrete | ✔ | ✔ |
+| wall | ✔ | ✔ |
+| soul_sand | ✔ | ✔ |
+| slime | ❌ | ❌ |
+| cobweb | ✔ | ✔ |
+| cauldron | ✔ | ✔ |
+| hopper | ✔ | ✔ |
+
+
+#### walk on concrete
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward right | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+| backward left | ✔ | ✔ |
+| backward right | ✔ | ✔ |
+
+
+#### walk on concrete#sprint
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on concrete#sneak
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward left | ✔ | ✔ |
+| forward swift sneak III | ✔ | ✔ |
+
+
+#### walk on concrete#jump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| on the spot | ✔ | ✔ |
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on ice
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+
+
+#### walk on soul sand
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| forward | ✔ | ✔ |
+| backward | ✔ | ✔ |
+| right | ✔ | ✔ |
+| left | ✔ | ✔ |
+| forward soul speed III | ✔ | ✔ |
+
+
+#### jump bump
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| creative long press | ✔ | ✔ |
+| creative short press sparse | ✔ | ✔ |
+| creative short press close | ❌ | ❌ |
+| survival long press | ✔ | ✔ |
+| survival spam | ✔ | ✔ |
+
+
+#### block transition
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| sneak small step down | ✔ | ✔ |
+| sneak big step down | ✔ | ✔ |
+| step up crouching under block | ❌ | ❌ |
+| back and forth soul sand | ✔ | ✔ |
+
+
+#### collisions
+
+|  | 1e-03 | 1e-06 |
+|---|---|---|
+| south | ✔ | ✔ |
+| north | ✔ | ✔ |
+| east | ✔ | ✔ |
+| west | ✔ | ✔ |
+| south facing east | ✔ | ✔ |
+| north facing east | ✔ | ✔ |
+| east facing east | ✔ | ✔ |
+| west facing east | ✔ | ✔ |
+
+</details>
+
 ## 1.21.7
 Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -129,6 +254,7 @@ Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 ## 1.21.5
@@ -256,6 +382,7 @@ Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 
 </details>
 
+
 ## 1.21.4
 Last run on 05-06-2025 07:13, commit [ff13b5a72081908c708558c80d5c80297ace7b01](https://github.com/adepierre/Botcraft/tree/ff13b5a72081908c708558c80d5c80297ace7b01)
 
@@ -380,6 +507,7 @@ Last run on 05-06-2025 07:13, commit [ff13b5a72081908c708558c80d5c80297ace7b01](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -513,6 +641,7 @@ Last run on 13-05-2025 01:07, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.21
 Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -637,6 +766,7 @@ Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -779,6 +909,7 @@ Last run on 08-05-2025 23:47, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.17.1
 Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -914,6 +1045,7 @@ Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 
 
 
+
 ## 1.12.2
 Last run on 17-04-2025 02:50, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -1036,6 +1168,7 @@ Last run on 17-04-2025 02:50, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 

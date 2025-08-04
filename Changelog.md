@@ -2,6 +2,10 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 08/25
+- add compatibility for 1.21.8
+- replace Google servers with DNS4EU for DNS resolutions
+
 ## 07/25
 - add compatibility for 1.21.6 and 1.21.7
 - fix some race conditions in entities metadata loading

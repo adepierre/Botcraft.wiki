@@ -2,6 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 09/25
+- fix pathfinding lock when trying to jump in powdersnow
+- add a getter for blockstates variables (powered, facing, open, ...)
+- add a test for firework boosting while flying with elytra
+- clean all remaining trailing whitespaces
+
 ## 08/25
 - add compatibility for 1.21.8
 - replace Google servers with DNS4EU for DNS resolutions

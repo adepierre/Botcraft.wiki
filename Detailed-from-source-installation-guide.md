@@ -130,7 +130,7 @@ Wait for the solution to be fully loaded. On the top of the window, click on the
 
 ![image](https://user-images.githubusercontent.com/24371370/175789317-26c31447-f331-4e94-92f4-f7daafaa0ee1.png)
 
-Now you're ready to compile the code. Right click on the ``Examples`` folder on the left panel, and click ``Generate`` to launch the compilation. It might take a few minutes the first time.
+Now you're ready to compile the code. Right click on the ``Examples`` folder on the left panel, and click ``Build`` to launch the compilation. It might take a few minutes the first time.
 
 ![image](https://user-images.githubusercontent.com/24371370/175789347-1a4f94b2-899c-4cff-9837-61414f64111e.png)
 

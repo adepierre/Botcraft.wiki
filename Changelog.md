@@ -2,6 +2,12 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 10/25
+- add support for 1.21.9
+- add support for 1.21.10
+- add support for encryption in offline mode for 1.20.5+ (non vanilla behaviour)
+- fix random u-turn during pathfinding when going fast
+
 ## 09/25
 - fix pathfinding lock when trying to jump in powdersnow
 - add a getter for blockstates variables (powered, facing, open, ...)

@@ -2,6 +2,17 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 11/25
+- add a new Connect function to be used with minecraft token
+- refactoring authentifier class
+- better [trajectory reports](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for failed physics tests
+- fix compilation for < 1.21.9
+- fix compilation on windows for 1.19.1/1.19.2
+- add link to the [botcraft template repo](https://github.com/adepierre/botcraft-project-template) in the README
+- fix elytra rocket test for 1.12.2
+- fix best breaking tool for bookshelf
+- add some elytra physics trajectory tests
+
 ## 10/25
 - add support for 1.21.9
 - add support for 1.21.10

@@ -1,10 +1,10 @@
 # Connection
 
-Botcraft supports both servers in offline and online mode. If the server is in online mode, a valid Microsoft account (legacy Mojang accounts don't work anymore) owning the game is required. The connection is perfomed by the [Connect function](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Game/ConnectionClient.cpp#L20) of the client. Botcraft uses a cache file to avoid asking credentials everytime. Please note that your credentials are never stored in files, only temporary access tokens and player chat certificates are.
+Botcraft supports both servers in offline and online mode. If the server is in online mode, a valid Microsoft account (legacy Mojang accounts don't work anymore) owning the game is required. The connection is perfomed by the [Connect function](https://github.com/adepierre/Botcraft/blob/master/botcraft/src/Game/ConnectionClient.cpp#L20) of the client. Botcraft uses a cache file to avoid asking credentials everytime. Please note that your credentials are never stored in files, only temporary access tokens are.
 
 ## Offline mode
 
-If you know the server you want to connect to is in offline mode (i.e. accepting "cracked" clients), a minecraft account is not required. Any login can be used, and ``force_microsoft_account`` must be set to false (it is by default if omitted). In this case, there will be no connection made to authentication server, and no credentials are used.
+If you know the server you want to connect to is in offline mode (i.e. accepting "cracked" clients), a minecraft account is not required. Any non-empty login can be used. In this case, there will be no connection made to authentication server, and no credentials are used.
 
 ## Mojang account
 
@@ -18,4 +18,8 @@ Mojang accounts don't work anymore since March 10 2022 (see [this article](https
 
 The easiest way to connect with a Microsoft account is to use an empty string as login in the connect function call. Botcraft will contact the microsoft authentication server, and display a link and a code in the console. You'll have to follow the instructions on this link in your browser to connect with the Microsoft account you want to use. Once done, botcraft will store the access token in the cache file for future use.
 
-As the login is used as a key to identify the credentials, you can't use multiple accounts with this solution. In case you want to use multiple accounts, you need to use different logins for each one and set ``force_microsoft_account`` to true when calling the connect function. This way, each account will be identified in the cache file with the login you gave, allowing multiple accounts usage.
+As the login is used as a key to identify the credentials, you can't use multiple accounts with this solution. In case you want to use multiple accounts, you need to use the ``ConnectMicrosoft`` function instead, with different cache keys. This way, each account will be identified in the cache file with the login you gave, allowing multiple accounts usage.
+
+## Minecraft token
+
+There is an additional ``ConnectMinecraftToken`` function you can use to connect. It requires a *valid* minecraft access token. Botcraft will **not** check it or refresh it. The connection will fail if it's not valid.

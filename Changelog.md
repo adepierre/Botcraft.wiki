@@ -6,6 +6,7 @@ Here you can track the history of the project from the time I started this page.
 - fix crash when connecting to a server with many players
 - add missing saddle equipment slot on entities
 - fix rocket boosting being sent one tick too early
+- fix crash when receiving an armor trim recipe in 1.21.5+
 
 ## 11/25
 - add a new Connect function to be used with minecraft token

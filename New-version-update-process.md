@@ -16,4 +16,19 @@ This is quite simple, in the main CMakeLists.txt file, the ``GameVersionValues``
 Note that if a file hasn't changed since a previous version, you can simply add it to the ``previous_custom_files.txt`` file so the repo only contains one instance of each unique file instead of one copy per minecraft version.
 
 
+## ProtocolCraft
+
+The next step is to update protocolCraft with all changes on packets and their associated types. Don't forget to use proper PROTOCOL_VERSION #if preprocessor conditions to make sure new code is included in the correct versions.
+
+### Packets
+Adding/removing a packet for a given version is quite similar. Here are the steps to follow.
+
+- add a hpp file in ``protocolCraft/include/protocolCraft/Packets/XXX/XXXbound`` (only to add a new packet, don't remove files when a packet needs to be removed, use #if preprocessor conditions instead)
+- include this file in either ``protocolCraft/include/protocolCraft/AllClientboundPackets.hpp`` or ``protocolCraft/include/protocolCraft/AllServerboundPackets.hpp``
+- add the packet class in one of the AllXXXboundXXXPackets tuple below. /!\ The order of the packet in the tuple must match its minecraft protocol ID (i.e. first packet is ID 0, then ID 1 etc...).
+- in ``protocolCraft/src/BasePacket.cpp`` add a ``DEFINE_PACKET_CLASS`` line with the new class. This will allow you to use the ``SERIALIZED_FIELD`` in the class.
+
+### Types
+For subtypes, the process is similar but simpler, as there is no tuple or ID for them. Usually ``protocolCraft/src/NetworkType.cpp`` is the place to add a type with a ``DEFINE_NETWORK_TYPE`` call. If the type is a data subtype of a another type (like for particles, recipes, components etc...) then it's often better to keep the ``DEFINE_NETWORK_TYPE`` in the corresponding cpp file.
+
 WIP WIP

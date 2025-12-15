@@ -31,4 +31,14 @@ Adding/removing a packet for a given version is quite similar. Here are the step
 ### Types
 For subtypes, the process is similar but simpler, as there is no tuple or ID for them. Usually ``protocolCraft/src/NetworkType.cpp`` is the place to add a type with a ``DEFINE_NETWORK_TYPE`` call. If the type is a data subtype of a another type (like for particles, recipes, components etc...) then it's often better to keep the ``DEFINE_NETWORK_TYPE`` in the corresponding cpp file.
 
-WIP WIP
+
+## Botcraft
+
+Updating botcraft is way less straightforward and can vary quite a lot based on what new features there are in the minecraft update. Most of the time, entities need to be updated (creating the hpp and cpp file, adding the type to the enum in ``botcraft/include/botcraft/Game/Entities/entity/Entity.hpp``, adding it to the factory in ``botcraft/src/Game/Entities/entity/Entity.cpp`` and make sure all attributes are correct). Also it can be a good idea to check the Enums in ``botcraft/include/botcraft/Game/Enums.hpp``.
+
+For the other features I'm usually following an iterative process running the online/physics tests and checking what's broken before fixing them.
+
+
+## Tests and examples
+
+Tests and examples may also have to be updated in order to compile after some changes to protocolCraft/botcraft. For the tests that run a server (online/physics) it may also be necessary to update some server side stuff (commands syntax, regex output etc...).

@@ -2,6 +2,9 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 01/26
+- 1.21.11 support
+
 ## 12/25
 - fix crash when connecting to a server with many players
 - add missing saddle equipment slot on entities

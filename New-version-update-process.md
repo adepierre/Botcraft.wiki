@@ -42,3 +42,7 @@ For the other features I'm usually following an iterative process running the on
 ## Tests and examples
 
 Tests and examples may also have to be updated in order to compile after some changes to protocolCraft/botcraft. For the tests that run a server (online/physics) it may also be necessary to update some server side stuff (commands syntax, regex output etc...).
+
+## Misc
+
+Once a new version is supported, there are a few extra things to change: the readme should be updated with the new version, as well as the list of versions that can be requested in ``.github/ISSUE_TEMPLATE/version-request.yml``.

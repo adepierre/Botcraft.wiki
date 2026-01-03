@@ -4,6 +4,9 @@ Here you can track the history of the project from the time I started this page.
 
 ## 01/26
 - 1.21.11 support
+- simplify physics test trajectories format
+- add a test for recipes packet parsing
+- add missing enchantment string for 1.20.5+
 
 ## 12/25
 - fix crash when connecting to a server with many players

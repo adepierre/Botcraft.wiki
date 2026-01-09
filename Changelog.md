@@ -2,6 +2,9 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 02/26
+- fix connection to hypixel for 1.20.2+
+
 ## 01/26
 - 1.21.11 support
 - simplify physics test trajectories format

@@ -4,6 +4,11 @@ Here you can track the history of the project from the time I started this page.
 
 ## 02/26
 - fix connection to hypixel for 1.20.2+
+- add knockback from explode packets
+- fix compilation with GUI enabled with newest cmake version
+- fix mouse/keyboard callbacl calling uninitialized player pointer
+- fix thread unsafe screenshot function
+- small pathfinding refactoring to prepare some potential future tests
 
 ## 01/26
 - 1.21.11 support

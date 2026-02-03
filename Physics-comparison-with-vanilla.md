@@ -6,7 +6,7 @@ It works by comparing the trajectories of a vanilla client and a botcraft client
 
 (if you are viewing this page from the doxygen documentation, it may not be up-to-date, please refer to the [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for the latest version)
 ## 1.21.11
-Last run on 09-01-2026 00:17, commit [5e06fbfad19911d697277f839c55acf81857feed](https://github.com/adepierre/Botcraft/tree/5e06fbfad19911d697277f839c55acf81857feed)
+Last run on 03-02-2026 01:17, commit [3f3cd7cc7ae69d8275442185a7a02dac23db7cce](https://github.com/adepierre/Botcraft/tree/3f3cd7cc7ae69d8275442185a7a02dac23db7cce)
 
 
 <details>
@@ -138,7 +138,6 @@ Last run on 09-01-2026 00:17, commit [5e06fbfad19911d697277f839c55acf81857feed](
 | forward soul speed III | ✔ |
 
 </details>
-
 
 ## 1.21.10
 Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](https://github.com/adepierre/Botcraft/tree/93ce6fdf8015392f323c06a988f477aa296e9770)
@@ -273,6 +272,7 @@ Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](
 | forward soul speed III | ✔ |
 
 </details>
+
 
 
 
@@ -420,6 +420,7 @@ Last run on 08-11-2025 20:51, commit [e03df4d963064a79bca63a9a175947c1e5173378](
 
 
 
+
 ## 1.21.8
 Last run on 28-12-2025 10:17, commit [e0851ef4dae23fb9c5f8fbba40fd41272105338a](https://github.com/adepierre/Botcraft/tree/e0851ef4dae23fb9c5f8fbba40fd41272105338a)
 
@@ -557,6 +558,7 @@ Last run on 28-12-2025 10:17, commit [e0851ef4dae23fb9c5f8fbba40fd41272105338a](
 
 
 
+
 ## 1.21.7
 Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -681,6 +683,7 @@ Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -849,6 +852,7 @@ Last run on 09-08-2025 09:47, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.5
 Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -973,6 +977,7 @@ Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1138,6 +1143,7 @@ Last run on 10-08-2025 06:39, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.1
 Last run on 27-01-2026 14:22, commit [5e06fbfad19911d697277f839c55acf81857feed](https://github.com/adepierre/Botcraft/tree/5e06fbfad19911d697277f839c55acf81857feed)
 
@@ -1272,6 +1278,7 @@ Last run on 27-01-2026 14:22, commit [5e06fbfad19911d697277f839c55acf81857feed](
 
 </details>
 
+
 ## 1.21
 Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -1396,6 +1403,7 @@ Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1582,6 +1590,7 @@ Last run on 08-05-2025 23:47, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.18.2
 Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](https://github.com/adepierre/Botcraft/tree/100715fab248ded7750d3c153c0262f36e331c25)
 
@@ -1705,6 +1714,7 @@ Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1878,6 +1888,7 @@ Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 
 
 
+
 ## 1.12.2
 Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](https://github.com/adepierre/Botcraft/tree/669ae0eabbc5cab25872538dab775403b06ed590)
 
@@ -2000,6 +2011,7 @@ Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 

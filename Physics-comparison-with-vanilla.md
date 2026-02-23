@@ -139,6 +139,7 @@ Last run on 03-02-2026 01:17, commit [3f3cd7cc7ae69d8275442185a7a02dac23db7cce](
 
 </details>
 
+
 ## 1.21.10
 Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](https://github.com/adepierre/Botcraft/tree/93ce6fdf8015392f323c06a988f477aa296e9770)
 
@@ -272,6 +273,7 @@ Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](
 | forward soul speed III | ✔ |
 
 </details>
+
 
 
 
@@ -421,6 +423,7 @@ Last run on 08-11-2025 20:51, commit [e03df4d963064a79bca63a9a175947c1e5173378](
 
 
 
+
 ## 1.21.8
 Last run on 28-12-2025 10:17, commit [e0851ef4dae23fb9c5f8fbba40fd41272105338a](https://github.com/adepierre/Botcraft/tree/e0851ef4dae23fb9c5f8fbba40fd41272105338a)
 
@@ -559,6 +562,7 @@ Last run on 28-12-2025 10:17, commit [e0851ef4dae23fb9c5f8fbba40fd41272105338a](
 
 
 
+
 ## 1.21.7
 Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -683,6 +687,7 @@ Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -853,6 +858,7 @@ Last run on 09-08-2025 09:47, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.5
 Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -977,6 +983,7 @@ Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1144,8 +1151,9 @@ Last run on 10-08-2025 06:39, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.1
-Last run on 27-01-2026 14:22, commit [5e06fbfad19911d697277f839c55acf81857feed](https://github.com/adepierre/Botcraft/tree/5e06fbfad19911d697277f839c55acf81857feed)
+Last run on 23-02-2026 03:55, commit [eaddff6fec522fbab1b6d0f8dda665d1b38c00b0](https://github.com/adepierre/Botcraft/tree/eaddff6fec522fbab1b6d0f8dda665d1b38c00b0)
 
 
 <details>
@@ -1246,7 +1254,7 @@ Last run on 27-01-2026 14:22, commit [5e06fbfad19911d697277f839c55acf81857feed](
 
 | Test | Result |
 |---|---|
-| forward | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>2.5</td><td>2.5</td><td>0</td><td>${\color{red}1}$</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>2.5196</td><td>${\color{red}2.598}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>2.63544</td><td>${\color{red}2.74951}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>2.79668</td><td>${\color{red}2.93023}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>2.98272</td><td>${\color{red}3.12691}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.1823</td><td>${\color{red}3.33229}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.38927</td><td>${\color{red}3.54243}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.60028</td><td>${\color{red}3.75517}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.81349</td><td>${\color{red}3.96932}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.9299</td><td>${\color{red}4.08625}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>3.99346</td><td>${\color{red}4.15009}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td><td>4.02816</td><td>${\color{red}4.18495}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
+| forward | ✔ |
 | backward | ✔ |
 | right | ✔ |
 | left | ✔ |
@@ -1274,10 +1282,9 @@ Last run on 27-01-2026 14:22, commit [5e06fbfad19911d697277f839c55acf81857feed](
 | backward | ✔ |
 | right | ✔ |
 | left | ✔ |
-| forward soul speed III | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.5</td><td>2.5</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.598</td><td>${\color{red}2.65827}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.66688</td><td>${\color{red}2.79217}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.75198</td><td>${\color{red}2.91275}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.84592</td><td>${\color{red}3.02608}$</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.94469</td><td>${\color{red}3.13543}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>2.99862</td><td>${\color{red}3.19514}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>3.02807</td><td>${\color{red}3.22774}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>3.04414</td><td>${\color{red}3.24554}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2.5</td><td>2.5</td><td>0.875</td><td>0.875</td><td>3.05292</td><td>${\color{red}3.25526}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
+| forward soul speed III | ✔ |
 
 </details>
-
 
 ## 1.21
 Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
@@ -1403,6 +1410,7 @@ Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1591,6 +1599,7 @@ Last run on 08-05-2025 23:47, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.18.2
 Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](https://github.com/adepierre/Botcraft/tree/100715fab248ded7750d3c153c0262f36e331c25)
 
@@ -1714,6 +1723,7 @@ Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1889,6 +1899,7 @@ Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 
 
 
+
 ## 1.12.2
 Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](https://github.com/adepierre/Botcraft/tree/669ae0eabbc5cab25872538dab775403b06ed590)
 
@@ -2011,6 +2022,7 @@ Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 

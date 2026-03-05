@@ -2,6 +2,11 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 03/26
+- **BREAKING** add a new Settings static class to control resolution, framerate, take screenshots etc...
+- fix race condition when swapping the behaviour tree
+- fix some uninitialized variables in the rendering loop
+
 ## 02/26
 - fix connection to hypixel for 1.20.2+
 - add knockback from explode packets

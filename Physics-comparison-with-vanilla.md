@@ -139,8 +139,9 @@ Last run on 05-03-2026 21:21, commit [9a646888b1bc3a576746534c0c1bad58bddf7400](
 
 </details>
 
+
 ## 1.21.10
-Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](https://github.com/adepierre/Botcraft/tree/93ce6fdf8015392f323c06a988f477aa296e9770)
+Last run on 07-03-2026 05:30, commit [9a646888b1bc3a576746534c0c1bad58bddf7400](https://github.com/adepierre/Botcraft/tree/9a646888b1bc3a576746534c0c1bad58bddf7400)
 
 
 <details>
@@ -175,9 +176,9 @@ Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](
 
 | Test | Result |
 |---|---|
-| gliding looking straight | ✔ |
-| gliding looking up | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.42</td><td>0.42</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.7532</td><td>0.7532</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.00134</td><td>1.00134</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.16611</td><td>1.16611</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.24919</td><td>1.24919</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.2522</td><td>1.2522</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.13541</td><td>1.13541</td><td>0.505589</td><td>0.505589</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.980631</td><td>0.980631</td><td>0.518411</td><td>0.518411</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.791114</td><td>0.791114</td><td>0.539905</td><td>0.539905</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.57003</td><td>0.57003</td><td>0.571313</td><td>0.571313</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.320437</td><td>0.320437</td><td>0.613692</td><td>0.613692</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.0452747</td><td>0.0452747</td><td>0.667926</td><td>0.667926</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.734737</td><td>0.734737</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.801424</td><td>${\color{red}0.801548}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.86811</td><td>${\color{red}0.838027}$</td><td>0</td><td>${\color{red}1}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.904521</td><td>${\color{red}0.871222}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.937655</td><td>${\color{red}0.889347}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.955746</td><td>${\color{red}0.899243}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
-| gliding looking down | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.42</td><td>0.42</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.7532</td><td>0.7532</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.00134</td><td>1.00134</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.16611</td><td>1.16611</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.24919</td><td>1.24919</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.2522</td><td>1.2522</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.13541</td><td>1.13541</td><td>0.505589</td><td>0.505589</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.980135</td><td>0.980135</td><td>0.518552</td><td>0.518552</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.789019</td><td>0.789019</td><td>0.54053</td><td>0.54053</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.56454</td><td>0.56454</td><td>0.573031</td><td>0.573031</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.309001</td><td>0.309001</td><td>0.617434</td><td>0.617434</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.0245432</td><td>0.0245432</td><td>0.675006</td><td>0.675006</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.746902</td><td>0.746902</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.820306</td><td>${\color{red}0.818797}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.89371</td><td>${\color{red}0.858052}$</td><td>0</td><td>${\color{red}1}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.933789</td><td>${\color{red}0.893774}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.970261</td><td>${\color{red}0.913279}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.990174</td><td>${\color{red}0.923928}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
+| gliding looking straight | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.42</td><td>0.42</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.7532</td><td>0.7532</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>1.00134</td><td>1.00134</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>1.16611</td><td>1.16611</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>1.2</td><td>${\color{red}1.24919}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>1.1216</td><td>${\color{red}1.2522}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.967045</td><td>${\color{red}1.16802}$</td><td>0.515613</td><td>${\color{red}0.508504}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.813088</td><td>${\color{red}1.07613}$</td><td>0.546623</td><td>${\color{red}0.526206}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.659658</td><td>${\color{red}0.977448}$</td><td>0.592822</td><td>${\color{red}0.5537}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.506693</td><td>${\color{red}0.872767}$</td><td>0.654012</td><td>${\color{red}0.591493}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.354137</td><td>${\color{red}0.762799}$</td><td>0.730002</td><td>${\color{red}0.640018}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.201943</td><td>${\color{red}0.648167}$</td><td>0.820606</td><td>${\color{red}0.699638}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0.0500678</td><td>${\color{red}0.529422}$</td><td>0.925646</td><td>${\color{red}0.770657}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.407048}$</td><td>1.04495</td><td>${\color{red}0.853329}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.281475}$</td><td>1.16425</td><td>${\color{red}0.947859}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.153079}$</td><td>1.22939</td><td>${\color{red}1.05441}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.0221942}$</td><td>1.28867</td><td>${\color{red}1.17313}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>1.32104</td><td>${\color{red}1.30409}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>1.33871</td><td>${\color{red}1.43506}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>1.34836</td><td>${\color{red}1.50657}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>1.35363</td><td>${\color{red}1.57165}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
+| gliding looking up | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.42</td><td>0.42</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.7532</td><td>0.7532</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.00134</td><td>1.00134</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.16611</td><td>1.16611</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.2</td><td>${\color{red}1.24919}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>1.1216</td><td>${\color{red}1.2522}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.930529</td><td>${\color{red}1.13541}$</td><td>0.509143</td><td>${\color{red}0.505589}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.706903</td><td>${\color{red}0.980631}$</td><td>0.528704</td><td>${\color{red}0.518411}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.453892</td><td>${\color{red}0.791114}$</td><td>0.559766</td><td>${\color{red}0.539905}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0.174544</td><td>${\color{red}0.57003}$</td><td>0.603235</td><td>${\color{red}0.571313}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.320437}$</td><td>0.659845</td><td>${\color{red}0.613692}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.0452747}$</td><td>0.71669</td><td>${\color{red}0.667926}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.773535</td><td>${\color{red}0.734737}$</td><td>0</td><td>${\color{red}1}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.804573</td><td>${\color{red}0.801548}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.832817</td><td>${\color{red}0.838027}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.848238</td><td>${\color{red}0.871222}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.856658</td><td>${\color{red}0.889347}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>-45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.861256</td><td>${\color{red}0.899243}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
+| gliding looking down | <details><summary>❌</summary><table><thead><tr><th colspan="9">Inputs</th><th colspan="2">X</th><th colspan="2">Y</th><th colspan="2">Z</th><th colspan="2">On Ground</th></tr><tr><th>↑</th><th>←</th><th>↓</th><th>→</th><th>Jump</th><th>Sneak</th><th>Sprint</th><th>Yaw</th><th>Pitch</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th><th>V</th><th>B</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.42</td><td>0.42</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.7532</td><td>0.7532</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.00134</td><td>1.00134</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.16611</td><td>1.16611</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.2</td><td>${\color{red}1.24919}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>1.1216</td><td>${\color{red}1.2522}$</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.930529</td><td>${\color{red}1.13541}$</td><td>0.509143</td><td>${\color{red}0.505589}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.706092</td><td>${\color{red}0.980135}$</td><td>0.528934</td><td>${\color{red}0.518552}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.450591</td><td>${\color{red}0.789019}$</td><td>0.560754</td><td>${\color{red}0.54053}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0.16617</td><td>${\color{red}0.56454}$</td><td>0.605866</td><td>${\color{red}0.573031}$</td><td>0</td><td>0</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.309001}$</td><td>0.665424</td><td>${\color{red}0.617434}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>${\color{red}0.0245432}$</td><td>0.726615</td><td>${\color{red}0.675006}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.787806</td><td>${\color{red}0.746902}$</td><td>0</td><td>${\color{red}1}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.821216</td><td>${\color{red}0.818797}$</td><td>1</td><td>${\color{red}0}$</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.851619</td><td>${\color{red}0.858052}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.86822</td><td>${\color{red}0.893774}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.877283</td><td>${\color{red}0.913279}$</td><td>1</td><td>1</td></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>45</td><td>0.5</td><td>0.5</td><td>0</td><td>0</td><td>0.882232</td><td>${\color{red}0.923928}$</td><td>1</td><td>1</td></tr></tbody></table></details> |
 
 
 #### fall on
@@ -272,14 +273,6 @@ Last run on 04-12-2025 22:30, commit [93ce6fdf8015392f323c06a988f477aa296e9770](
 | forward soul speed III | ✔ |
 
 </details>
-
-
-
-
-
-
-
-
 
 ## 1.21.9
 Last run on 08-11-2025 20:51, commit [e03df4d963064a79bca63a9a175947c1e5173378](https://github.com/adepierre/Botcraft/tree/e03df4d963064a79bca63a9a175947c1e5173378)
@@ -414,6 +407,7 @@ Last run on 08-11-2025 20:51, commit [e03df4d963064a79bca63a9a175947c1e5173378](
 | forward soul speed III | ✔ |
 
 </details>
+
 
 
 
@@ -565,6 +559,7 @@ Last run on 28-12-2025 10:17, commit [e0851ef4dae23fb9c5f8fbba40fd41272105338a](
 
 
 
+
 ## 1.21.7
 Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -689,6 +684,7 @@ Last run on 01-07-2025 19:07, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -863,6 +859,7 @@ Last run on 09-08-2025 09:47, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.5
 Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](https://github.com/adepierre/Botcraft/tree/a673577228dbab69f63ea8f3298979aca0be8c10)
 
@@ -987,6 +984,7 @@ Last run on 16-07-2025 03:00, commit [a673577228dbab69f63ea8f3298979aca0be8c10](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1158,6 +1156,7 @@ Last run on 10-08-2025 06:39, commit [4dee309ab49608b4b774f187e93182df8d055604](
 
 
 
+
 ## 1.21.1
 Last run on 23-02-2026 03:55, commit [eaddff6fec522fbab1b6d0f8dda665d1b38c00b0](https://github.com/adepierre/Botcraft/tree/eaddff6fec522fbab1b6d0f8dda665d1b38c00b0)
 
@@ -1293,6 +1292,7 @@ Last run on 23-02-2026 03:55, commit [eaddff6fec522fbab1b6d0f8dda665d1b38c00b0](
 </details>
 
 
+
 ## 1.21
 Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](https://github.com/adepierre/Botcraft/tree/ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd)
 
@@ -1417,6 +1417,7 @@ Last run on 15-04-2025 22:55, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1609,6 +1610,7 @@ Last run on 08-05-2025 23:47, commit [b0a23e534e18f9aac4ef99e02bcf06fd8deba56b](
 
 
 
+
 ## 1.18.2
 Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](https://github.com/adepierre/Botcraft/tree/100715fab248ded7750d3c153c0262f36e331c25)
 
@@ -1732,6 +1734,7 @@ Last run on 26-09-2025 16:43, commit [100715fab248ded7750d3c153c0262f36e331c25](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 
@@ -1911,6 +1914,7 @@ Last run on 15-04-2025 16:43, commit [ab4c384e41bbbb9ed1be2487ceb5f56762ee96cd](
 
 
 
+
 ## 1.12.2
 Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](https://github.com/adepierre/Botcraft/tree/669ae0eabbc5cab25872538dab775403b06ed590)
 
@@ -2033,6 +2037,7 @@ Last run on 18-10-2025 02:53, commit [669ae0eabbc5cab25872538dab775403b06ed590](
 | west facing east | ✔ | ✔ |
 
 </details>
+
 
 
 

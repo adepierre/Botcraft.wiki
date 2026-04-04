@@ -2,6 +2,13 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 04/26
+- add 26.1 support
+- add 26.1.1 support
+- fix rendering not activated in UserControlledClient example
+- fix compilation for versions < 1.20.2
+- add test for attacking an entity
+
 ## 03/26
 - **BREAKING** add a new Settings static class to control resolution, framerate, take screenshots etc...
 - fix race condition when swapping the behaviour tree

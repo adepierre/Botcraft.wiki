@@ -8,6 +8,7 @@ Here you can track the history of the project from the time I started this page.
 - fix rendering not activated in UserControlledClient example
 - fix compilation for versions < 1.20.2
 - add test for attacking an entity
+- fix typo in Open Sign Editor packet name
 
 ## 03/26
 - **BREAKING** add a new Settings static class to control resolution, framerate, take screenshots etc...

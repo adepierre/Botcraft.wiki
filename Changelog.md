@@ -2,6 +2,13 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 05/26
+- add 26.1.2 support
+- auto close version request once binaries are available
+- fix test crash when physics trajectory folder does not exist
+- fix implementation for ServerboundCustomClickActionConfigurationPacket
+- set pauseOnLostFocus option false when collecting vanilla physics trajectories
+
 ## 04/26
 - add 26.1 support
 - add 26.1.1 support

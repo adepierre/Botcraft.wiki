@@ -2,6 +2,10 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 06/26
+- fix crafting task when called with empty slots
+- SyncAction now returns the action return status (success/failure)
+
 ## 05/26
 - add 26.1.2 support
 - auto close version request once binaries are available

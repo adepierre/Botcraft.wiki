@@ -2,6 +2,11 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 07/26
+- fix memory leak when authentication is called multiple times
+- add support for 26.2
+- add support for chunked HTTP response (fix authentication)
+
 ## 06/26
 - fix crafting task when called with empty slots
 - SyncAction now returns the action return status (success/failure)

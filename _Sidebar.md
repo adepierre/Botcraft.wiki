@@ -13,6 +13,7 @@
 - [Physics](Physics)
 - [Test framework](Test-framework)
 - [World Eater Example](World-Eater-example)
+
 - <details> <summary><a href="Physics-comparison-with-vanilla">Physics comparison with vanilla</a></summary>
 
     - [26.2](26.2)

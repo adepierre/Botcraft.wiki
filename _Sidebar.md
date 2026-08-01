@@ -15,6 +15,7 @@
 - [World Eater Example](World-Eater-example)
  
 - <details open> <summary><a href="Physics-comparison-with-vanilla">Physics comparison with vanilla</a></summary>
+
     - [26.2](26.2)
     - [26.1.2](26.1.2)
     - [26.1.1](26.1.1)
@@ -32,4 +33,5 @@
     - [1.18.2](1.18.2)
     - [1.17.1](1.17.1)
     - [1.12.2](1.12.2)
+
 </details>

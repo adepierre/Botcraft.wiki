@@ -4,6 +4,11 @@ Here you can track the history of the project from the time I started this page.
 
 ## 08/26
 
+- split the physics test results per version in the wiki
+- fix 28 bugs in the protocol implementation for various versions
+- add regex check in github action for version requests
+- fix 9 bugs in physics implementation
+
 ## 07/26
 - fix memory leak when authentication is called multiple times
 - add support for 26.2

@@ -2,6 +2,9 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 08/26
+- [test](1.21.11)
+
 ## 07/26
 - fix memory leak when authentication is called multiple times
 - add support for 26.2

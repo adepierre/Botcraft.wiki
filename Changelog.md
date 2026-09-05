@@ -2,8 +2,15 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
-## 08/26
+## 09/26
+- Speed up compilation using cmake unity build for entities
+- Disable rendering when collecting physics trajectories with vanilla client
+- Fix 1.21.4 compilation
+- Add new hotbar index selection feature
+- Fix particle packet for versions < 1.15
+- Fix on-demand build broken by github actions update
 
+## 08/26
 - split the physics test results per version in the wiki
 - fix 28 bugs in the protocol implementation for various versions
 - add regex check in github action for version requests

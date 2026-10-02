@@ -2,6 +2,13 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 10/26
+- Add support for 26.3
+- Fix shelf mushroom bouncing in physics
+- Fix broken github actions for versions with format X.Y
+- Fix multiple small bugs in pathfinding
+- Add support for versions 1.8 to 1.12.1 to protocolCraft
+
 ## 09/26
 - Speed up compilation using cmake unity build for entities
 - Disable rendering when collecting physics trajectories with vanilla client

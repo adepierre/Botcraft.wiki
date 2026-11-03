@@ -2,6 +2,21 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 11/26
+- Refactor in ProtocolCraft with a new DynamicType template for runtime dispatch
+- Components protocol fix for 26.3
+- Add new constructors to NBT class
+- Add broader support for chat parsing
+- Refactor of the Authentifier class
+- Refactor of entities to add compile time metadata name check
+- Fix structures (villages, trial chambers...) being generated on the test server in 26.1+
+- Fix TP signs not working on the test server in 26.3+
+- Small fixes and cleanup in InventoryManager, World and Chunks
+- Fix some potential deadlocks and race conditions
+- Fix ClientboundLevelParticlesPacket implementation in 26.3+
+- Fix logger not always logging error to file before crashing
+- Fix non-updated localplayer vectors when receiving orientation packet
+
 ## 10/26
 - Add support for 26.3
 - Fix shelf mushroom bouncing in physics

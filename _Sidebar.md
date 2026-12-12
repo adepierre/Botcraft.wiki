@@ -16,6 +16,7 @@
  
 - <details open> <summary><a href="Physics-comparison-with-vanilla">Physics comparison with vanilla</a></summary>
 
+    - [26.4](26.4)
     - [26.3](26.3)
     - [26.2](26.2)
     - [26.1.2](26.1.2)

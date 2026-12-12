@@ -2,6 +2,10 @@
 
 Here you can track the history of the project from the time I started this page. Only main points are added when I don't forget, see commit history for a complete version.
 
+## 12/26
+- refactoring, prep work and optimisations for pathfinding
+- Add support for 26.4
+
 ## 11/26
 - Refactor in ProtocolCraft with a new DynamicType template for runtime dispatch
 - Components protocol fix for 26.3

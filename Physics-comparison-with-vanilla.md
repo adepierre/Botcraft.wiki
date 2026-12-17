@@ -7,6 +7,7 @@ It works by comparing the trajectories of a vanilla client and a botcraft client
 (if you are viewing this page from the doxygen documentation, it may not be up-to-date or broken, please refer to the [wiki page](https://github.com/adepierre/Botcraft/wiki/Physics-comparison-with-vanilla) for the latest version)
 
 <!--- END OF HEADER --->
+- [26.4.1](26.4.1)
 - [26.4](26.4)
 - [26.3](26.3)
 - [26.2](26.2)
